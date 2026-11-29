@@ -1,0 +1,15 @@
+{
+  "title": "Replication package for \"Do Learned Models Beat the Burndown? An Empirical Comparison of Early Sprint-Outcome Prediction on Open-Source Agile Projects\"",
+  "upload_type": "software",
+  "description": "Code and derived data to reproduce every table and figure of the paper. The study reconstructs the commitment and the daily burndown of 1,159 Sprints from 33 open-source projects of the public TAWOS dataset (v1.1) and compares seven models for early prediction (at 30%, 50% and 70% of the Sprint) of whether a Sprint delivers at least 80% of its commitment: the ideal burndown, a calibrated burndown, Monte Carlo simulation, logistic regression, a multilayer perceptron, gradient boosting and a multilayer perceptron over the burndown curve. See README.md for instructions.",
+  "creators": [
+    {"name": "Moreira Filho, Ricardo"},
+    {"name": "Mussel, Marcelo Corrêa"},
+    {"name": "Silva, Lázaro Eduardo da"}
+  ],
+  "license": "MIT",
+  "keywords": ["Scrum", "sprint prediction", "burndown", "machine learning", "baselines", "empirical software engineering"],
+  "related_identifiers": [
+    {"identifier": "10.5522/04/21308124", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "dataset"}
+  ]
+}

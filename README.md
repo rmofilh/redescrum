@@ -33,7 +33,7 @@ The script runs, in order:
 | 7 models × 2 evaluation splits × sensitivity scenarios | `src.artigo.avaliacao` | `reports/artigo/predicoes.csv`, `parametros_por_dobra.csv` |
 | Metrics and project-cluster bootstrap intervals | `src.artigo.metricas` | `reports/artigo/metricas.csv`, `diferencas.csv`, `por_projeto.csv`, `calibracao.csv` |
 | Supplementary extended hyperparameter grid | `src.artigo.avaliacao --grade-estendida`, `src.artigo.metricas --grade-estendida` | `reports/artigo/*_grade_estendida.csv` |
-| Figures | `src.artigo.figuras` | `reports/artigo/figuras/fig_diferencas.png`, `fig_calibracao.png` |
+| Figures | `src.artigo.figuras` (`src.artigo.figuras_pt` for the Portuguese draft) | `reports/artigo/figuras/fig_diferencas.png`, `fig_calibracao.png` (`*_pt.png`) |
 
 `python -m src.artigo.resumo` prints all result tables in Markdown; `reports/artigo/resumo_resultados.md` holds a commented copy.
 
@@ -56,6 +56,7 @@ Starts from the versioned `data/raw/csv/12–17` and runs: variable construction
 | Per-project results | `reports/artigo/por_projeto.csv` | — |
 | Reliability diagram (Figure 2) | `reports/artigo/calibracao.csv` | — |
 | Learned cutoffs and chosen hyperparameters per fold | `reports/artigo/parametros_por_dobra*.csv` | — |
+| Supplementary: minimum leaf size in gradient boosting (`python -m src.artigo.folhas_gb`) | `reports/artigo/diferencas_folhas_gb.csv` | models `gb_folha20`…`gb_folha200` |
 | RQ3 screening | `reports/artigo/q3_triagem.csv` | `p_wald_agrupado`, `passa` |
 | RQ3 re-evaluation: vs. calibrated burndown / with vs. without the new variable | `reports/artigo/diferencas_q3.csv` / `diferencas_q3_pareadas.csv` | models with suffix `_q3` |
 
@@ -115,8 +116,14 @@ Identifiers and comments in the code are in Portuguese. Key terms: *Sprint compr
 
 ## Citation
 
+Authors: Ricardo Moreira Filho, Marcelo Corrêa Mussel, Lázaro Eduardo da Silva.
+
 Paper: *to be added after acceptance.* Replication package: Zenodo DOI *to be added*.
 
 If you use the data, please also cite TAWOS:
 
 > Tawosi, V., Al-Subaihin, A., Moussa, R., Sarro, F. (2022). A Versatile Dataset of Agile Open Source Software Projects. In *Proceedings of the 19th International Conference on Mining Software Repositories (MSR)*, pp. 707–711. ACM. https://doi.org/10.1145/3524842.3528029
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The files in `data/` are derived from TAWOS v1.1, which is distributed under the Apache License 2.0; that license continues to apply to them.
