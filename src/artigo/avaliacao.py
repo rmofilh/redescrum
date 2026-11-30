@@ -2,7 +2,8 @@
 
 Modelos (ordem crescente de complexidade):
   burndown_ideal       folga = %concluído − %tempo; "cumpre" se folga >= 0. Sem treino, sem probabilidade.
-  burndown_calibrado   regressão logística sobre a folga (2 parâmetros): mesma ordenação, probabilidade calibrada.
+  burndown_calibrado   regressão logística sobre a folga, ajustada em cada momento k (2 parâmetros por k):
+                       mesma ordenação do ideal dentro de cada k, probabilidade calibrada.
   monte_carlo          probabilidade simulada a partir das entregas diárias das Sprints anteriores. Sem treino.
   reg_logistica        regressão logística sobre as variáveis tabulares (fronteira linear).
   mlp                  perceptron de múltiplas camadas sobre as variáveis tabulares (fronteira não linear).
@@ -14,7 +15,7 @@ Protocolo:
   - Parâmetros escolhidos só no treino, por validação cruzada interna agrupada por projeto (log-loss).
   - Corte de decisão = proporção de positivos no treino (regra de Bayes para a acurácia balanceada
     quando o modelo é calibrado); burndown_ideal usa folga >= 0.
-  - Cenário "equipe nova": StratifiedGroupKFold (5 dobras) por projeto.
+  - Cenário "equipe nova": deixa um projeto de fora por vez (LeaveOneGroupOut, 33 dobras).
   - Cenário "equipe com histórico": 5 cortes no tempo; treino = Sprints encerradas antes do corte,
     teste = Sprints iniciadas entre o corte e o seguinte.
 Saída: reports/artigo/predicoes.csv (uma linha por Sprint × k × modelo × cenário × divisão).
@@ -28,7 +29,8 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import GridSearchCV, StratifiedGroupKFold
+from sklearn.metrics import log_loss, make_scorer
+from sklearn.model_selection import GridSearchCV, LeaveOneGroupOut, StratifiedGroupKFold
 from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import FunctionTransformer, StandardScaler
@@ -60,6 +62,8 @@ CENARIOS = {
     "L60": ("sp", 60, None),
     "itens": ("itens", 80, None),
     "sem_DM": ("sp", 80, "DM"),
+    # base por itens restrita às mesmas Sprints da base principal (separa o efeito da unidade do da amostra)
+    "itens_mesmas": ("itens", 80, None),
 }
 
 MODELOS = ["burndown_ideal", "burndown_calibrado", "monte_carlo", "reg_logistica", "mlp",
@@ -86,6 +90,9 @@ GRADES_ESTENDIDAS = {
     "gradient_boosting": {"m__learning_rate": [0.01, 0.05], "m__max_depth": [1, 2],
                           "m__max_iter": [50, 100], "m__l2_regularization": [0.0, 1.0]},
 }
+
+
+LOG_LOSS = make_scorer(log_loss, greater_is_better=False, response_method="predict_proba", labels=[0, 1])
 
 
 def _log1p(X):
@@ -127,7 +134,7 @@ def tabular_q3():
 
 def preparar(base, mc, curvas, cenario, conjunto="base"):
     unidade, L, excluir = CENARIOS[cenario]
-    d = base[base.usa_sp] if unidade == "sp" else base
+    d = base[base.usa_sp] if unidade == "sp" or cenario == "itens_mesmas" else base
     frac = "frac_sp_final" if unidade == "sp" else "frac_itens_final"
     pct = "pct_pontos_concluidos" if unidade == "sp" else "pct_itens_concluidos"
     d = d.assign(y=(d[frac] >= L / 100 - 1e-9).astype(int), folga=d[pct] - d.pct_tempo)
@@ -149,13 +156,9 @@ def preparar(base, mc, curvas, cenario, conjunto="base"):
 # ---------- divisões ----------
 
 def divisao_equipe_nova(d):
-    """StratifiedGroupKFold por projeto; estratifica pelo rótulo da Sprint (as 3 linhas k ficam juntas)."""
-    s = d.drop_duplicates("sprint_id")
-    cv = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEMENTE)
-    for i, (tr, te) in enumerate(cv.split(s, s.y, s.projeto)):
-        ids_te = set(s.sprint_id.iloc[te])
-        mask = d.sprint_id.isin(ids_te).to_numpy()
-        yield i, np.flatnonzero(~mask), np.flatnonzero(mask)
+    """Deixa um projeto de fora por vez (as 3 linhas k de cada Sprint ficam juntas). Determinística."""
+    for i, (tr, te) in enumerate(LeaveOneGroupOut().split(d, d.y, d.projeto)):
+        yield i, tr, te
 
 
 def cortes_tempo(d, n=5):
@@ -183,13 +186,20 @@ def ajustar_prever(nome, d, tr, te, cols, grades=None):
     if nome == "monte_carlo":
         return dte.p_mc.to_numpy(), dte.p_mc.to_numpy(), prev, ""
     if nome == "burndown_calibrado":
-        m = LogisticRegression(C=1e6, max_iter=5000).fit(dtr[["folga"]], dtr.y)
-        p = m.predict_proba(dte[["folga"]])[:, 1]
-        return p, p, prev, f"w={m.coef_[0][0]:.3f}; b={m.intercept_[0]:.3f}"
+        # um ajuste por momento k: a mesma folga significa coisas diferentes em 30% e em 70% da Sprint
+        p, par = np.full(len(te), np.nan), []
+        for k in KS:
+            mtr, mte = (dtr.k == k).to_numpy(), (dte.k == k).to_numpy()
+            m = LogisticRegression(C=1e6, max_iter=5000).fit(dtr.loc[mtr, ["folga"]], dtr.y[mtr])
+            if mte.any():
+                p[mte] = m.predict_proba(dte.loc[mte, ["folga"]])[:, 1]
+            par.append(f"k={k}: w={m.coef_[0][0]:.4f}; b={m.intercept_[0]:.4f}")
+        return p, p, prev, " | ".join(par)
     feats = cols + CURVA if nome == "mlp_curva" else cols
     interno = StratifiedGroupKFold(n_splits=3, shuffle=True, random_state=SEMENTE)
     # divisão interna por Sprint/projeto: usa o rótulo da Sprint e agrupa por projeto
-    busca = GridSearchCV(pipeline(nome, feats), grades[nome], scoring="neg_log_loss",
+    # log-loss com as duas classes declaradas: definida mesmo se uma dobra interna ficar sem positivas
+    busca = GridSearchCV(pipeline(nome, feats), grades[nome], scoring=LOG_LOSS,
                          cv=interno, n_jobs=-1, refit=True)
     busca.fit(dtr[feats], dtr.y, groups=dtr.projeto)
     p = busca.predict_proba(dte[feats])[:, 1]
@@ -227,7 +237,7 @@ def main():
     curvas = pd.read_csv(carregar.PROCESSED / "curvas.csv")
     execucoes = [("principal", "equipe_nova"), ("principal", "equipe_com_historico"),
                  ("L70", "equipe_nova"), ("L60", "equipe_nova"), ("itens", "equipe_nova"),
-                 ("sem_DM", "equipe_nova")]
+                 ("itens_mesmas", "equipe_nova"), ("sem_DM", "equipe_nova")]
     preds, params = [], []
     for cen, div in execucoes:
         p, q = rodar(base, mc, curvas, cen, div)

@@ -1,8 +1,8 @@
 # Pergunta 3: variáveis além do burndown
 
-> Gerado por `src/artigo/relatorio_q3.py` a partir dos CSVs de `reports/artigo/` e `data/`; nenhum número foi digitado à mão.
-> Especificação: `artigo/especificacao_q3_claude_code.md`. Decisões: `artigo/base_decisoes_artigo.md` (A8, A9).
-> Reprodução (com o dump no MySQL): `scripts/rodar_q3.sh`.
+> Gerado por `src/artigo/relatorio_q3.py` a partir dos CSVs de `reports/artigo/` e `data/`; os números vêm dos CSVs, exceto as contagens de consultas feitas diretamente no MySQL (seção 3), registradas à mão.
+> Especificação: `docs/historico/especificacao_q3_claude_code.md`. Decisões: `docs/historico/base_decisoes_artigo.md` (A8, A9).
+> Reprodução: `scripts/rodar_q3.sh` (a partir dos CSVs versionados) ou `SKIP_SQL=0 scripts/rodar_q3.sh` (com o dump no MySQL).
 
 ## 1. Resumo
 
@@ -57,27 +57,27 @@ Conferência manual (Sprint 438, MESOS, k = 0,5): mudanças de responsável e li
 | itens | 0.3 | `comentarios_recentes_rel` | 0.185 | 0.020 | 51% | 0 |
 | itens | 0.3 | `trocas_responsavel_rel` | 0.243 | 0.053 | 55% | 0 |
 | itens | 0.3 | `dependencias_abertas_rel` | 0.023 | 0.000 | 22% | 0 |
-| itens | 0.3 | `historico_cumprimento` | 0.142 | 0.000 | 26% | 53 |
+| itens | 0.3 | `historico_cumprimento` | 0.111 | 0.000 | 22% | 53 |
 | itens | 0.5 | `comentarios_recentes_rel` | 0.157 | 0.000 | 46% | 0 |
 | itens | 0.5 | `trocas_responsavel_rel` | 0.304 | 0.087 | 61% | 0 |
 | itens | 0.5 | `dependencias_abertas_rel` | 0.022 | 0.000 | 21% | 0 |
-| itens | 0.5 | `historico_cumprimento` | 0.142 | 0.000 | 26% | 53 |
+| itens | 0.5 | `historico_cumprimento` | 0.111 | 0.000 | 22% | 53 |
 | itens | 0.7 | `comentarios_recentes_rel` | 0.152 | 0.000 | 47% | 0 |
 | itens | 0.7 | `trocas_responsavel_rel` | 0.373 | 0.125 | 65% | 0 |
 | itens | 0.7 | `dependencias_abertas_rel` | 0.021 | 0.000 | 21% | 0 |
-| itens | 0.7 | `historico_cumprimento` | 0.142 | 0.000 | 26% | 53 |
+| itens | 0.7 | `historico_cumprimento` | 0.111 | 0.000 | 22% | 53 |
 | sp | 0.3 | `comentarios_recentes_rel` | 0.186 | 0.034 | 54% | 0 |
 | sp | 0.3 | `trocas_responsavel_rel` | 0.161 | 0.000 | 50% | 0 |
 | sp | 0.3 | `dependencias_abertas_rel` | 0.028 | 0.000 | 27% | 0 |
-| sp | 0.3 | `historico_cumprimento` | 0.131 | 0.000 | 25% | 22 |
+| sp | 0.3 | `historico_cumprimento` | 0.111 | 0.000 | 23% | 22 |
 | sp | 0.5 | `comentarios_recentes_rel` | 0.158 | 0.000 | 48% | 0 |
 | sp | 0.5 | `trocas_responsavel_rel` | 0.206 | 0.045 | 56% | 0 |
 | sp | 0.5 | `dependencias_abertas_rel` | 0.028 | 0.000 | 27% | 0 |
-| sp | 0.5 | `historico_cumprimento` | 0.131 | 0.000 | 25% | 22 |
+| sp | 0.5 | `historico_cumprimento` | 0.111 | 0.000 | 23% | 22 |
 | sp | 0.7 | `comentarios_recentes_rel` | 0.165 | 0.019 | 51% | 0 |
 | sp | 0.7 | `trocas_responsavel_rel` | 0.245 | 0.071 | 61% | 0 |
 | sp | 0.7 | `dependencias_abertas_rel` | 0.025 | 0.000 | 26% | 0 |
-| sp | 0.7 | `historico_cumprimento` | 0.131 | 0.000 | 25% | 22 |
+| sp | 0.7 | `historico_cumprimento` | 0.111 | 0.000 | 23% | 22 |
 
 ## 5. Triagem (teste incremental)
 
@@ -85,26 +85,26 @@ Cenário principal (SP, L = 0,8), 1.159 Sprints, 33 projetos, separadamente em c
 
 | Variável | k | n | coef. | EP agrupado | p (LR) | p (Wald agrupado) | AUC sem → com | Passa |
 |---|---|---|---|---|---|---|---|---|
-| `comentarios_recentes_rel` | 0.3 | 1159 | +0.080 | 0.315 | 0.776 | 0.801 | 0.772 → 0.772 | não |
-| `comentarios_recentes_rel` | 0.5 | 1159 | -0.263 | 0.551 | 0.499 | 0.632 | 0.849 → 0.848 | não |
-| `comentarios_recentes_rel` | 0.7 | 1159 | +0.069 | 0.337 | 0.850 | 0.838 | 0.904 → 0.904 | não |
-| `trocas_responsavel_rel` | 0.3 | 1159 | +0.517 | 0.334 | 0.012 | 0.122 | 0.772 → 0.785 | não |
-| `trocas_responsavel_rel` | 0.5 | 1159 | +0.409 | 0.226 | 0.037 | 0.070 | 0.849 → 0.854 | não |
-| `trocas_responsavel_rel` | 0.7 | 1159 | +0.173 | 0.259 | 0.323 | 0.504 | 0.904 → 0.905 | não |
-| `dependencias_abertas_rel` | 0.3 | 1159 | -5.357 | 3.815 | 0.036 | 0.160 | 0.772 → 0.782 | não |
-| `dependencias_abertas_rel` | 0.5 | 1159 | -3.249 | 3.822 | 0.231 | 0.395 | 0.849 → 0.850 | não |
-| `dependencias_abertas_rel` | 0.7 | 1159 | +1.001 | 2.564 | 0.740 | 0.696 | 0.904 → 0.904 | não |
-| `historico_cumprimento` | 0.3 | 1137 | +1.859 | 0.312 | 1.59e-07 | 2.69e-09 | 0.772 → 0.808 | sim |
-| `historico_cumprimento` | 0.5 | 1137 | +1.437 | 0.316 | 1.68e-04 | 5.50e-06 | 0.847 → 0.864 | sim |
-| `historico_cumprimento` | 0.7 | 1137 | +1.165 | 0.332 | 0.004 | 4.49e-04 | 0.902 → 0.906 | sim |
+| `comentarios_recentes_rel` | 0.3 | 1159 | +0.367 | 0.286 | 0.198 | 0.199 | 0.773 → 0.775 | não |
+| `comentarios_recentes_rel` | 0.5 | 1159 | +0.079 | 0.139 | 0.765 | 0.570 | 0.855 → 0.855 | não |
+| `comentarios_recentes_rel` | 0.7 | 1159 | +0.490 | 0.253 | 0.189 | 0.053 | 0.907 → 0.909 | não |
+| `trocas_responsavel_rel` | 0.3 | 1159 | +0.546 | 0.330 | 0.012 | 0.098 | 0.773 → 0.789 | não |
+| `trocas_responsavel_rel` | 0.5 | 1159 | +0.441 | 0.240 | 0.034 | 0.066 | 0.855 → 0.861 | não |
+| `trocas_responsavel_rel` | 0.7 | 1159 | +0.192 | 0.278 | 0.299 | 0.490 | 0.907 → 0.909 | não |
+| `dependencias_abertas_rel` | 0.3 | 1159 | -11.685 | 4.747 | 0.001 | 0.014 | 0.773 → 0.792 | não |
+| `dependencias_abertas_rel` | 0.5 | 1159 | -8.295 | 4.627 | 0.031 | 0.073 | 0.855 → 0.860 | não |
+| `dependencias_abertas_rel` | 0.7 | 1159 | -1.551 | 3.029 | 0.694 | 0.608 | 0.907 → 0.907 | não |
+| `historico_cumprimento` | 0.3 | 1137 | +1.978 | 0.370 | 2.28e-06 | 8.86e-08 | 0.773 → 0.813 | sim |
+| `historico_cumprimento` | 0.5 | 1137 | +1.447 | 0.364 | 0.001 | 6.92e-05 | 0.852 → 0.870 | sim |
+| `historico_cumprimento` | 0.7 | 1137 | +1.139 | 0.435 | 0.019 | 0.009 | 0.905 → 0.908 | sim |
 
-Leitura: `dependencias_abertas_rel` (k = 0,3); `trocas_responsavel_rel` (k = 0,3, 0,5) têm p < 0,05 no teste ingênuo, mas não com erros agrupados por projeto: o efeito aparente vem de diferenças entre projetos, não de informação nova sobre a Sprint.
+Leitura: `dependencias_abertas_rel` (k = 0,5); `trocas_responsavel_rel` (k = 0,3, 0,5) têm p < 0,05 no teste ingênuo, mas não com erros agrupados por projeto: o efeito aparente vem de diferenças entre projetos, não de informação nova sobre a Sprint.
 
 ## 6. Reavaliação com as variáveis aprovadas
 
 Conjunto novo = `TABULAR` + `historico_cumprimento` (`avaliacao.tabular_q3`; `TABULAR` não mudou). Mesmos modelos aprendidos, grades, sementes, cortes de decisão e divisões da rodada principal; sem rebalanceamento. As ausências (Sprints sem anteriores) são tratadas pelo mesmo pré-processamento (mediana + indicador). Arquivos: `predicoes_q3.csv`, `parametros_por_dobra_q3.csv`, `metricas_q3.csv`, `diferencas_q3.csv`, `diferencas_q3_pareadas.csv`.
 
-Os modelos sem as variáveis novas foram rodados de novo no mesmo arquivo, para que a comparação use as mesmas Sprints e os mesmos sorteios. Conferência: 31.302 predições coincidem com `reports/artigo/predicoes.csv` (maior diferença absoluta no escore: 7.8e-16).
+Os modelos sem as variáveis novas foram rodados de novo no mesmo arquivo, para que a comparação use as mesmas Sprints e os mesmos sorteios. Conferência: 31.302 predições coincidem com `reports/artigo/predicoes.csv` (maior diferença absoluta no escore: 0.0e+00).
 
 ▲/▼: intervalo de 95% (reamostragem de projetos, 2.000 sorteios) acima/abaixo de zero.
 
@@ -114,45 +114,45 @@ Os modelos sem as variáveis novas foram rodados de novo no mesmo arquivo, para 
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | +0.010 [-0.022; +0.037] | -0.002 [-0.031; +0.020] | -0.003 [-0.019; +0.009] |
-| Regressão logística + Q3 | +0.035 [+0.001; +0.062] ▲ | +0.010 [-0.025; +0.037] | -0.001 [-0.019; +0.010] |
-| MLP | -0.048 [-0.092; +0.006] | -0.045 [-0.085; -0.007] ▼ | -0.027 [-0.051; -0.008] ▼ |
-| MLP + Q3 | +0.006 [-0.039; +0.044] | -0.017 [-0.061; +0.019] | -0.014 [-0.036; -0.000] ▼ |
-| Gradient Boosting | -0.049 [-0.104; +0.035] | -0.050 [-0.077; -0.000] ▼ | -0.033 [-0.055; +0.001] |
-| Gradient Boosting + Q3 | -0.029 [-0.064; +0.029] | -0.042 [-0.069; +0.006] | -0.031 [-0.053; -0.001] ▼ |
-| MLP + curva | -0.015 [-0.055; +0.031] | -0.022 [-0.057; +0.010] | -0.010 [-0.032; +0.011] |
-| MLP + curva + Q3 | +0.001 [-0.050; +0.043] | -0.015 [-0.072; +0.021] | -0.014 [-0.048; +0.004] |
+| Regressão logística | +0.008 [-0.021; +0.028] | +0.009 [-0.023; +0.031] | -0.008 [-0.029; +0.008] |
+| Regressão logística + Q3 | +0.041 [-0.002; +0.070] | +0.026 [-0.015; +0.059] | -0.003 [-0.023; +0.010] |
+| MLP | -0.002 [-0.039; +0.036] | -0.022 [-0.052; +0.002] | -0.016 [-0.037; -0.001] ▼ |
+| MLP + Q3 | +0.011 [-0.055; +0.060] | +0.000 [-0.062; +0.044] | -0.026 [-0.068; -0.003] ▼ |
+| Gradient Boosting | -0.011 [-0.042; +0.025] | -0.021 [-0.057; +0.004] | -0.020 [-0.045; -0.002] ▼ |
+| Gradient Boosting + Q3 | +0.011 [-0.023; +0.055] | -0.014 [-0.057; +0.015] | -0.021 [-0.055; +0.001] |
+| MLP + curva | +0.008 [-0.023; +0.031] | -0.011 [-0.067; +0.022] | -0.021 [-0.067; +0.010] |
+| MLP + curva + Q3 | +0.014 [-0.055; +0.067] | -0.007 [-0.093; +0.046] | -0.028 [-0.100; +0.010] |
 
 **Diferença de PR-AUC para o burndown calibrado**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | -0.018 [-0.047; +0.017] | -0.021 [-0.046; +0.007] | -0.020 [-0.048; +0.008] |
-| Regressão logística + Q3 | +0.022 [-0.008; +0.054] | -0.004 [-0.032; +0.022] | -0.005 [-0.035; +0.019] |
-| MLP | -0.066 [-0.099; -0.013] ▼ | -0.055 [-0.084; -0.024] ▼ | -0.044 [-0.074; -0.020] ▼ |
-| MLP + Q3 | -0.066 [-0.101; -0.031] ▼ | -0.108 [-0.160; -0.049] ▼ | -0.098 [-0.147; -0.045] ▼ |
-| Gradient Boosting | -0.043 [-0.097; +0.041] | -0.054 [-0.089; +0.005] | -0.055 [-0.104; +0.010] |
-| Gradient Boosting + Q3 | -0.030 [-0.076; +0.044] | -0.047 [-0.083; +0.007] | -0.047 [-0.088; +0.008] |
-| MLP + curva | -0.056 [-0.089; -0.002] ▼ | -0.058 [-0.091; -0.019] ▼ | -0.070 [-0.113; -0.020] ▼ |
-| MLP + curva + Q3 | -0.024 [-0.055; +0.012] | -0.022 [-0.070; +0.015] | -0.040 [-0.081; -0.009] ▼ |
+| Regressão logística | -0.009 [-0.040; +0.029] | -0.028 [-0.053; -0.003] ▼ | -0.017 [-0.040; +0.005] |
+| Regressão logística + Q3 | +0.018 [-0.025; +0.057] | -0.015 [-0.055; +0.013] | -0.015 [-0.053; +0.014] |
+| MLP | -0.030 [-0.059; +0.016] | -0.030 [-0.068; -0.000] ▼ | -0.013 [-0.030; +0.003] |
+| MLP + Q3 | -0.050 [-0.085; -0.010] ▼ | -0.046 [-0.112; -0.006] ▼ | -0.050 [-0.126; -0.010] ▼ |
+| Gradient Boosting | -0.028 [-0.045; +0.006] | -0.027 [-0.053; +0.004] | -0.031 [-0.056; -0.010] ▼ |
+| Gradient Boosting + Q3 | -0.007 [-0.028; +0.024] | -0.029 [-0.059; -0.003] ▼ | -0.033 [-0.073; -0.004] ▼ |
+| MLP + curva | -0.036 [-0.060; -0.011] ▼ | -0.045 [-0.097; +0.004] | -0.057 [-0.105; -0.018] ▼ |
+| MLP + curva + Q3 | -0.014 [-0.078; +0.029] | -0.032 [-0.100; +0.010] | -0.056 [-0.094; -0.025] ▼ |
 
 **Efeito direto das variáveis novas: mesmo modelo, sem → com (ROC-AUC); diferença [IC 95%]**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | 0.768 → 0.793; +0.025 [-0.000; +0.039] | 0.839 → 0.851; +0.012 [-0.003; +0.025] | 0.896 → 0.899; +0.003 [-0.006; +0.007] |
-| MLP | 0.710 → 0.764; +0.054 [-0.025; +0.123] | 0.796 → 0.824; +0.028 [-0.014; +0.072] | 0.873 → 0.886; +0.013 [-0.009; +0.034] |
-| Gradient Boosting | 0.710 → 0.730; +0.020 [-0.014; +0.044] | 0.791 → 0.799; +0.008 [-0.002; +0.015] | 0.867 → 0.868; +0.002 [-0.007; +0.007] |
-| MLP + curva | 0.744 → 0.760; +0.016 [-0.022; +0.038] | 0.819 → 0.826; +0.007 [-0.027; +0.029] | 0.889 → 0.885; -0.004 [-0.027; +0.011] |
+| Regressão logística | 0.753 → 0.785; +0.032 [-0.001; +0.058] | 0.846 → 0.863; +0.016 [-0.001; +0.034] | 0.893 → 0.898; +0.005 [-0.007; +0.012] |
+| MLP | 0.742 → 0.756; +0.013 [-0.058; +0.057] | 0.816 → 0.837; +0.022 [-0.029; +0.067] | 0.885 → 0.875; -0.010 [-0.042; +0.005] |
+| Gradient Boosting | 0.733 → 0.755; +0.023 [-0.004; +0.047] | 0.816 → 0.823; +0.007 [-0.013; +0.022] | 0.881 → 0.880; -0.001 [-0.017; +0.008] |
+| MLP + curva | 0.753 → 0.758; +0.005 [-0.043; +0.047] | 0.826 → 0.830; +0.005 [-0.033; +0.037] | 0.880 → 0.874; -0.006 [-0.036; +0.012] |
 
 **Idem, PR-AUC**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | 0.380 → 0.420; +0.040 [+0.004; +0.066] ▲ | 0.503 → 0.521; +0.017 [-0.011; +0.033] | 0.619 → 0.634; +0.015 [-0.008; +0.033] |
-| MLP | 0.331 → 0.332; +0.001 [-0.051; +0.034] | 0.469 → 0.417; -0.052 [-0.106; +0.006] | 0.595 → 0.542; -0.053 [-0.108; +0.003] |
-| Gradient Boosting | 0.355 → 0.368; +0.013 [-0.010; +0.027] | 0.471 → 0.478; +0.007 [-0.006; +0.017] | 0.584 → 0.592; +0.008 [-0.011; +0.023] |
-| MLP + curva | 0.341 → 0.373; +0.032 [-0.016; +0.071] | 0.467 → 0.503; +0.036 [-0.025; +0.081] | 0.570 → 0.600; +0.030 [-0.026; +0.072] |
+| Regressão logística | 0.386 → 0.413; +0.027 [-0.013; +0.052] | 0.490 → 0.504; +0.014 [-0.031; +0.035] | 0.619 → 0.621; +0.002 [-0.046; +0.030] |
+| MLP | 0.365 → 0.345; -0.021 [-0.068; +0.015] | 0.489 → 0.473; -0.016 [-0.071; +0.015] | 0.623 → 0.586; -0.037 [-0.110; -0.002] ▼ |
+| Gradient Boosting | 0.367 → 0.388; +0.021 [+0.000; +0.037] ▲ | 0.492 → 0.490; -0.002 [-0.021; +0.012] | 0.605 → 0.603; -0.002 [-0.025; +0.016] |
+| MLP + curva | 0.359 → 0.381; +0.022 [-0.032; +0.059] | 0.474 → 0.486; +0.012 [-0.037; +0.044] | 0.579 → 0.580; +0.001 [-0.040; +0.029] |
 
 ### Equipe com histórico (5 cortes no tempo)
 
@@ -160,58 +160,58 @@ Os modelos sem as variáveis novas foram rodados de novo no mesmo arquivo, para 
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | +0.046 [-0.001; +0.116] | +0.012 [-0.021; +0.034] | +0.002 [-0.012; +0.020] |
-| Regressão logística + Q3 | +0.074 [-0.001; +0.175] | +0.032 [-0.027; +0.099] | -0.007 [-0.030; +0.004] |
-| MLP | +0.049 [-0.020; +0.147] | +0.006 [-0.028; +0.030] | -0.013 [-0.050; +0.014] |
-| MLP + Q3 | +0.057 [-0.039; +0.198] | -0.001 [-0.082; +0.087] | -0.040 [-0.097; -0.017] ▼ |
-| Gradient Boosting | +0.043 [-0.033; +0.170] | +0.020 [-0.028; +0.059] | -0.010 [-0.042; +0.022] |
-| Gradient Boosting + Q3 | +0.063 [-0.013; +0.200] | +0.030 [-0.032; +0.082] | -0.019 [-0.061; +0.006] |
-| MLP + curva | +0.028 [-0.049; +0.138] | -0.013 [-0.071; +0.016] | -0.008 [-0.044; +0.024] |
-| MLP + curva + Q3 | +0.067 [-0.017; +0.203] | +0.013 [-0.069; +0.085] | -0.010 [-0.039; +0.013] |
+| Regressão logística | +0.061 [-0.003; +0.184] | +0.016 [-0.010; +0.045] | +0.008 [-0.004; +0.031] |
+| Regressão logística + Q3 | +0.102 [+0.025; +0.244] ▲ | +0.052 [-0.008; +0.132] | +0.002 [-0.013; +0.017] |
+| MLP | +0.066 [-0.025; +0.214] | -0.018 [-0.092; +0.020] | -0.010 [-0.060; +0.007] |
+| MLP + Q3 | +0.090 [-0.004; +0.252] | +0.016 [-0.082; +0.106] | -0.029 [-0.099; -0.005] ▼ |
+| Gradient Boosting | +0.064 [-0.024; +0.205] | -0.005 [-0.062; +0.036] | -0.034 [-0.100; +0.003] |
+| Gradient Boosting + Q3 | +0.087 [-0.004; +0.249] | +0.036 [-0.053; +0.125] | -0.037 [-0.107; +0.000] |
+| MLP + curva | +0.032 [-0.041; +0.125] | -0.027 [-0.082; +0.001] | -0.025 [-0.056; -0.004] ▼ |
+| MLP + curva + Q3 | +0.082 [-0.008; +0.241] | +0.012 [-0.078; +0.106] | -0.033 [-0.061; -0.018] ▼ |
 
 **Diferença de PR-AUC para o burndown calibrado**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | -0.011 [-0.050; +0.029] | -0.004 [-0.035; +0.032] | -0.007 [-0.041; +0.059] |
-| Regressão logística + Q3 | -0.003 [-0.047; +0.043] | -0.023 [-0.057; +0.020] | -0.007 [-0.057; +0.081] |
-| MLP | +0.017 [-0.013; +0.049] | +0.000 [-0.036; +0.024] | -0.016 [-0.049; +0.106] |
-| MLP + Q3 | +0.011 [-0.033; +0.034] | -0.044 [-0.087; -0.006] ▼ | -0.068 [-0.131; -0.004] ▼ |
-| Gradient Boosting | -0.012 [-0.061; +0.034] | -0.024 [-0.070; +0.060] | -0.064 [-0.111; +0.032] |
-| Gradient Boosting + Q3 | -0.002 [-0.039; +0.024] | -0.013 [-0.054; +0.071] | -0.065 [-0.117; +0.018] |
-| MLP + curva | -0.060 [-0.101; +0.004] | -0.062 [-0.113; -0.003] ▼ | -0.115 [-0.191; +0.004] |
-| MLP + curva + Q3 | -0.012 [-0.061; +0.017] | -0.009 [-0.069; +0.032] | -0.102 [-0.163; +0.031] |
+| Regressão logística | +0.036 [-0.012; +0.059] | +0.015 [-0.013; +0.030] | +0.003 [-0.045; +0.073] |
+| Regressão logística + Q3 | +0.047 [-0.015; +0.079] | +0.014 [-0.012; +0.038] | +0.016 [-0.027; +0.110] |
+| MLP | +0.017 [-0.011; +0.044] | -0.020 [-0.046; +0.012] | +0.008 [-0.029; +0.092] |
+| MLP + Q3 | -0.001 [-0.031; +0.038] | -0.034 [-0.074; +0.003] | -0.060 [-0.163; +0.002] |
+| Gradient Boosting | +0.018 [-0.028; +0.048] | -0.036 [-0.081; +0.069] | -0.034 [-0.087; +0.067] |
+| Gradient Boosting + Q3 | +0.015 [-0.026; +0.035] | -0.040 [-0.086; +0.068] | -0.047 [-0.093; +0.058] |
+| MLP + curva | -0.054 [-0.110; +0.026] | -0.072 [-0.115; -0.026] ▼ | -0.137 [-0.218; +0.005] |
+| MLP + curva + Q3 | +0.025 [-0.029; +0.055] | -0.012 [-0.077; +0.023] | -0.146 [-0.240; +0.010] |
 
 **Efeito direto das variáveis novas: mesmo modelo, sem → com (ROC-AUC); diferença [IC 95%]**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | 0.735 → 0.764; +0.028 [-0.039; +0.114] | 0.823 → 0.843; +0.020 [-0.029; +0.094] | 0.907 → 0.898; -0.009 [-0.032; +0.001] |
-| MLP | 0.739 → 0.747; +0.008 [-0.074; +0.106] | 0.817 → 0.810; -0.007 [-0.068; +0.076] | 0.891 → 0.864; -0.027 [-0.082; -0.006] ▼ |
-| Gradient Boosting | 0.733 → 0.753; +0.020 [-0.027; +0.080] | 0.831 → 0.840; +0.010 [-0.027; +0.058] | 0.894 → 0.886; -0.008 [-0.030; -0.000] ▼ |
-| MLP + curva | 0.718 → 0.756; +0.039 [-0.035; +0.137] | 0.798 → 0.824; +0.026 [-0.026; +0.121] | 0.896 → 0.894; -0.002 [-0.037; +0.030] |
+| Regressão logística | 0.711 → 0.752; +0.041 [-0.024; +0.110] | 0.812 → 0.848; +0.036 [-0.013; +0.105] | 0.913 → 0.906; -0.006 [-0.018; +0.001] |
+| MLP | 0.716 → 0.740; +0.024 [-0.092; +0.141] | 0.779 → 0.813; +0.034 [-0.032; +0.129] | 0.894 → 0.875; -0.019 [-0.053; -0.001] ▼ |
+| Gradient Boosting | 0.714 → 0.738; +0.024 [-0.027; +0.110] | 0.791 → 0.832; +0.041 [-0.005; +0.114] | 0.871 → 0.868; -0.003 [-0.029; +0.018] |
+| MLP + curva | 0.682 → 0.732; +0.050 [-0.004; +0.156] | 0.770 → 0.809; +0.039 [-0.015; +0.139] | 0.879 → 0.871; -0.008 [-0.037; +0.012] |
 
 **Idem, PR-AUC**
 
 | Modelo | k = 0,3 | k = 0,5 | k = 0,7 |
 |---|---|---|---|
-| Regressão logística | 0.259 → 0.266; +0.008 [-0.018; +0.030] | 0.364 → 0.345; -0.019 [-0.054; +0.015] | 0.583 → 0.584; +0.000 [-0.065; +0.078] |
-| MLP | 0.287 → 0.281; -0.006 [-0.046; +0.023] | 0.368 → 0.324; -0.044 [-0.078; -0.000] ▼ | 0.574 → 0.522; -0.052 [-0.184; -0.005] ▼ |
-| Gradient Boosting | 0.258 → 0.267; +0.010 [-0.019; +0.031] | 0.344 → 0.355; +0.011 [-0.023; +0.036] | 0.526 → 0.526; -0.001 [-0.049; +0.023] |
-| MLP + curva | 0.210 → 0.258; +0.048 [-0.002; +0.084] | 0.306 → 0.359; +0.053 [-0.033; +0.125] | 0.475 → 0.488; +0.013 [-0.051; +0.102] |
+| Regressão logística | 0.300 → 0.311; +0.011 [-0.008; +0.031] | 0.347 → 0.345; -0.001 [-0.020; +0.035] | 0.591 → 0.604; +0.013 [-0.028; +0.078] |
+| MLP | 0.281 → 0.263; -0.017 [-0.044; +0.024] | 0.312 → 0.298; -0.014 [-0.050; +0.019] | 0.596 → 0.529; -0.068 [-0.194; -0.009] ▼ |
+| Gradient Boosting | 0.282 → 0.279; -0.003 [-0.021; +0.015] | 0.296 → 0.292; -0.004 [-0.019; +0.012] | 0.554 → 0.541; -0.013 [-0.035; +0.040] |
+| MLP + curva | 0.211 → 0.289; +0.078 [-0.025; +0.126] | 0.259 → 0.320; +0.060 [-0.010; +0.113] | 0.452 → 0.442; -0.010 [-0.081; +0.063] |
 
 ### Parâmetros escolhidos no treino (com as variáveis novas)
 
 | Divisão | Modelo | Escolhas nas 5 dobras |
 |---|---|---|
 | equipe_com_historico | gradient_boosting_q3 | {'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100} ×5 |
-| equipe_com_historico | mlp_curva_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×5 |
-| equipe_com_historico | mlp_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×3; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×1; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)} ×1 |
-| equipe_com_historico | reg_logistica_q3 | {'m__C': 0.1} ×4; {'m__C': 0.01} ×1 |
-| equipe_nova | gradient_boosting_q3 | {'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100} ×5 |
-| equipe_nova | mlp_curva_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×5 |
-| equipe_nova | mlp_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)} ×2; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×1; {'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)} ×1; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×1 |
-| equipe_nova | reg_logistica_q3 | {'m__C': 0.1} ×5 |
+| equipe_com_historico | mlp_curva_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×4; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×1 |
+| equipe_com_historico | mlp_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×2; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×2; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)} ×1 |
+| equipe_com_historico | reg_logistica_q3 | {'m__C': 0.1} ×5 |
+| equipe_nova | gradient_boosting_q3 | {'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100} ×29; {'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100} ×3; {'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100} ×1 |
+| equipe_nova | mlp_curva_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×24; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×6; {'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)} ×2; {'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)} ×1 |
+| equipe_nova | mlp_q3 | {'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)} ×21; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)} ×7; {'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)} ×2; {'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)} ×1; {'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)} ×1; {'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)} ×1 |
+| equipe_nova | reg_logistica_q3 | {'m__C': 0.1} ×26; {'m__C': 0.01} ×3; {'m__C': 1.0} ×2; {'m__C': 10.0} ×2 |
 
 ## 7. Limitações
 

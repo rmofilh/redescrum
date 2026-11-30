@@ -1,6 +1,6 @@
 """Pergunta 3, passo 3: variáveis além do burndown, uma linha por Sprint × k × unidade.
 
-Lista fechada (artigo/base_decisoes_artigo.md, A8; definições em artigo/especificacao_q3_claude_code.md).
+Lista fechada (docs/historico/base_decisoes_artigo.md, A8; definições em docs/historico/especificacao_q3_claude_code.md).
 Toda variável usa só eventos com data <= t_k, t_k = início + k·(fim − início). Como em
 src/features/construir_base.py, itens já concluídos no início ficam fora e o denominador é o nº de
 itens comprometidos.
@@ -137,7 +137,7 @@ def historico_cumprimento(resumo):
 
 def construir():
     itens = pd.read_csv(carregar.INTERIM / "itens_sprint.csv",
-                        parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em"])
+                        parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em", "entregue_em"])
     resumo = pd.read_csv(carregar.INTERIM / "sprints_resumo.csv", parse_dates=["start_date", "end_date"])
     resumo = resumo[resumo.n_comprometidos.notna()]
     base = pd.read_csv(carregar.PROCESSED / "base_modelagem.csv", parse_dates=["start_date", "end_date"])

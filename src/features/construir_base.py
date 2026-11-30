@@ -33,7 +33,7 @@ def velocidade_anterior(resumo, entregue):
 
 def entregue_total(itens, unidade):
     """Entregue até o fim (comprometidos + adicionados) por Sprint — usado só como histórico de velocidade."""
-    v = itens[~itens.concluido_antes_inicio & (itens.concluido_em <= itens.fim)]
+    v = itens[~itens.concluido_antes_inicio & (itens.entregue_em <= itens.fim)]
     peso = v.sp.fillna(0) if unidade == "sp" else pd.Series(1.0, index=v.index)
     return peso.groupby(v.sprint_id).sum()
 
@@ -43,7 +43,7 @@ def variaveis_k(it, inicio, fim, k, linha):
     it = it[~it.concluido_antes_inicio]
     comp = it[it.papel == "comprometido"]
     adic = it[(it.papel == "adicionado") & (it.t_in <= t)]
-    feito = comp.concluido_em <= t
+    feito = comp.entregue_em <= t
     removido = comp.removido_em <= t
     sp_comp = comp.sp.fillna(0).sum()
     ativos = pd.concat([comp[~removido], adic[~(adic.removido_em <= t)]])
@@ -64,7 +64,7 @@ def variaveis_k(it, inicio, fim, k, linha):
 
 def construir():
     itens = pd.read_csv(carregar.INTERIM / "itens_sprint.csv",
-                        parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em"])
+                        parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em", "entregue_em"])
     resumo = pd.read_csv(carregar.INTERIM / "sprints_resumo.csv",
                          parse_dates=["start_date", "end_date", "complete_date"])
     resumo = resumo[resumo.n_comprometidos.notna()]

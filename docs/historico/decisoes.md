@@ -41,3 +41,12 @@
 | `notebooks/01_viabilidade.ipynb` (e `jupyter`/`nbconvert` do `requirements.txt`) | só repetia tabelas e figuras dos relatórios |
 | `__pycache__/` | gerado pelo Python |
 | `data/interim/` sai do git (fica no disco) | regenerado por `rodar_tudo.sh` a partir dos CSVs |
+
+## Revisão de 30/11/2026 (depois de uma revisão interna do código e do texto, feita com o assistente e aprovada pelo usuário)
+
+| # | Mudança | Motivo |
+|---|---|---|
+| R1 | O rótulo, o % concluído, a velocidade, o Monte Carlo e a curva passam a usar a entrega (`entregue_em`): item fechado com resolução de entrega e ainda na Sprint. Resoluções sem entrega (Won't Fix, Duplicate, Invalid, Cannot Reproduce etc.; lista em `src/data/reconstrucao.py`) e itens removidos antes de fechados não contam | O código contava esses itens como entregues, ao contrário das decisões 6 e 8 acima. Positivas na base principal: 125 → 100 |
+| R2 | Burndown calibrado ajustado em cada momento k (2 parâmetros por k), e não com os três k juntos | A mesma folga não significa o mesmo com 30% e com 70% da Sprint; o ajuste único criava a regra única de "20 pontos" e piorava a calibração no início da Sprint |
+| R3 | Cenário "equipe nova": deixa um projeto de fora por vez (33 dobras), no lugar de StratifiedGroupKFold com 5 dobras | As diferenças secundárias dependiam da semente da partição; a nova divisão é determinística |
+| R4 | Novas medidas e análises: ROC-AUC dentro do projeto, medidas do alarme, BSS com a prevalência do treino, Sprints já decididas, base por itens nas mesmas Sprints, cortes do calibrado por dobra, números descritivos gerados por código (`src/artigo/descritivos.py`) | Pedidos da revisão interna |

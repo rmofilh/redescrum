@@ -1,4 +1,4 @@
-"""Pergunta 3, passo 6: gera reports/artigo/q3_notas.md a partir dos CSVs (nenhum número digitado à mão).
+"""Pergunta 3, passo 6: gera reports/artigo/q3_notas.md a partir dos CSVs (exceto as contagens de consultas diretas ao MySQL, registradas à mão).
 
 Também calcula a diferença pareada "modelo com as variáveis novas − mesmo modelo sem elas" (ROC-AUC e
 PR-AUC), com intervalo de 95% por reamostragem de projetos (B = 2000), e grava
@@ -169,9 +169,9 @@ def main():
     w = o.append
     w("# Pergunta 3: variáveis além do burndown\n")
     w("> Gerado por `src/artigo/relatorio_q3.py` a partir dos CSVs de `reports/artigo/` e `data/`; "
-      "nenhum número foi digitado à mão.")
-    w("> Especificação: `artigo/especificacao_q3_claude_code.md`. Decisões: `artigo/base_decisoes_artigo.md` (A8, A9).")
-    w("> Reprodução (com o dump no MySQL): `scripts/rodar_q3.sh`.\n")
+      "os números vêm dos CSVs, exceto as contagens de consultas feitas diretamente no MySQL (seção 3), registradas à mão.")
+    w("> Especificação: `docs/historico/especificacao_q3_claude_code.md`. Decisões: `docs/historico/base_decisoes_artigo.md` (A8, A9).")
+    w("> Reprodução: `scripts/rodar_q3.sh` (a partir dos CSVs versionados) ou `SKIP_SQL=0 scripts/rodar_q3.sh` (com o dump no MySQL).\n")
 
     w("## 1. Resumo\n")
     w(f"- Lista fechada de 4 variáveis, todas construídas. Nenhuma foi acrescentada nem redefinida depois de ver resultados.")

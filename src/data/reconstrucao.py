@@ -18,9 +18,22 @@ def normalizar_status(s):
     return " ".join(str(s).lower().split()) if isinstance(s, str) else s
 
 
-# Status que significam "entregue" (categoria Done do Jira) nos 36 projetos com Sprints.
-# Won't Fix / Invalid / Duplicate (estados terminais sem entrega) NÃO contam como entrega.
+# Status de conclusão (categoria Done do Jira) nos 36 projetos com Sprints. Um item nesses status está fechado;
+# se ele foi entregue depende também da resolução (ver RESOLUCOES_SEM_ENTREGA).
+# Won't Fix / Invalid / Duplicate usados como STATUS ficam fora deste conjunto.
 STATUS_CONCLUIDO = {"closed", "resolved", "done", "complete", "completed"}
+
+# Resoluções finais que indicam fechamento SEM entrega. Um item fechado com uma delas não conta como entregue
+# (rótulo, % concluído, velocidade, Monte Carlo e curva). Resolução vazia e resoluções de entrega
+# (Fixed, Done, Complete(d), Implemented, Resolved, Deployed, Workaround, Answered...) contam como entrega.
+RESOLUCOES_SEM_ENTREGA = {
+    "duplicate", "won't fix", "cannot reproduce", "won't do", "gone away", "works as designed", "invalid",
+    "won't fix or usage issue", "incomplete", "unresolved", "deferred", "obsolete", "not our bug", "timed out",
+    "not a bug", "tracked elsewhere", "hold", "needs more info", "not a problem", "invalid: environment issue",
+    "abandoned", "invalid: works as expected", "handled by support", "declined", "rejected", "support request",
+    "out of scope", "unsolved mysteries", "parked", "inactive", "later", "pending closed",
+    "invalid: not supported",
+}
 
 # Status de "não está em execução": ainda não iniciado (categoria To Do do Jira), aguardando/bloqueado
 # ou encerrado sem entrega. Todo status fora deste conjunto e de STATUS_CONCLUIDO conta como "em andamento".

@@ -1,211 +1,1429 @@
 cenario,divisao,dobra,modelo,n_treino_sprints,n_teste_sprints,positivos_teste,parametros
-principal,equipe_nova,0,burndown_ideal,1102,57,11,
-principal,equipe_nova,0,burndown_calibrado,1102,57,11,w=6.711; b=-0.842
-principal,equipe_nova,0,monte_carlo,1102,57,11,
-principal,equipe_nova,0,reg_logistica,1102,57,11,{'m__C': 0.1}
-principal,equipe_nova,0,mlp,1102,57,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-principal,equipe_nova,0,gradient_boosting,1102,57,11,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_nova,0,mlp_curva,1102,57,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_nova,1,burndown_ideal,1030,129,9,
-principal,equipe_nova,1,burndown_calibrado,1030,129,9,w=6.539; b=-0.792
-principal,equipe_nova,1,monte_carlo,1030,129,9,
-principal,equipe_nova,1,reg_logistica,1030,129,9,{'m__C': 0.1}
-principal,equipe_nova,1,mlp,1030,129,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-principal,equipe_nova,1,gradient_boosting,1030,129,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_nova,1,mlp_curva,1030,129,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_nova,2,burndown_ideal,1068,91,15,
-principal,equipe_nova,2,burndown_calibrado,1068,91,15,w=6.348; b=-0.898
-principal,equipe_nova,2,monte_carlo,1068,91,15,
-principal,equipe_nova,2,reg_logistica,1068,91,15,{'m__C': 0.1}
-principal,equipe_nova,2,mlp,1068,91,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_nova,2,gradient_boosting,1068,91,15,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_nova,2,mlp_curva,1068,91,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_nova,3,burndown_ideal,778,381,28,
-principal,equipe_nova,3,burndown_calibrado,778,381,28,w=6.628; b=-0.573
-principal,equipe_nova,3,monte_carlo,778,381,28,
-principal,equipe_nova,3,reg_logistica,778,381,28,{'m__C': 1.0}
-principal,equipe_nova,3,mlp,778,381,28,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-principal,equipe_nova,3,gradient_boosting,778,381,28,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_nova,3,mlp_curva,778,381,28,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-principal,equipe_nova,4,burndown_ideal,658,501,62,
-principal,equipe_nova,4,burndown_calibrado,658,501,62,w=5.871; b=-1.067
-principal,equipe_nova,4,monte_carlo,658,501,62,
-principal,equipe_nova,4,reg_logistica,658,501,62,{'m__C': 0.1}
-principal,equipe_nova,4,mlp,658,501,62,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-principal,equipe_nova,4,gradient_boosting,658,501,62,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_nova,4,mlp_curva,658,501,62,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_com_historico,0,burndown_ideal,571,116,11,
-principal,equipe_com_historico,0,burndown_calibrado,571,116,11,w=6.215; b=-0.619
-principal,equipe_com_historico,0,monte_carlo,571,116,11,
-principal,equipe_com_historico,0,reg_logistica,571,116,11,{'m__C': 0.1}
-principal,equipe_com_historico,0,mlp,571,116,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_com_historico,0,gradient_boosting,571,116,11,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_com_historico,0,mlp_curva,571,116,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_com_historico,1,burndown_ideal,685,116,9,
-principal,equipe_com_historico,1,burndown_calibrado,685,116,9,w=6.445; b=-0.652
-principal,equipe_com_historico,1,monte_carlo,685,116,9,
-principal,equipe_com_historico,1,reg_logistica,685,116,9,{'m__C': 0.01}
-principal,equipe_com_historico,1,mlp,685,116,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-principal,equipe_com_historico,1,gradient_boosting,685,116,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_com_historico,1,mlp_curva,685,116,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,0,burndown_ideal,1152,7,0,
+principal,equipe_nova,0,burndown_calibrado,1152,7,0,k=0.3: w=6.6665; b=-1.5767 | k=0.5: w=7.3598; b=-0.7211 | k=0.7: w=8.4042; b=0.2468
+principal,equipe_nova,0,monte_carlo,1152,7,0,
+principal,equipe_nova,0,reg_logistica,1152,7,0,{'m__C': 0.1}
+principal,equipe_nova,0,mlp,1152,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,0,gradient_boosting,1152,7,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,0,mlp_curva,1152,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,1,burndown_ideal,1127,32,2,
+principal,equipe_nova,1,burndown_calibrado,1127,32,2,k=0.3: w=6.5068; b=-1.6136 | k=0.5: w=7.1254; b=-0.7851 | k=0.7: w=8.2013; b=0.1678
+principal,equipe_nova,1,monte_carlo,1127,32,2,
+principal,equipe_nova,1,reg_logistica,1127,32,2,{'m__C': 0.1}
+principal,equipe_nova,1,mlp,1127,32,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,1,gradient_boosting,1127,32,2,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+principal,equipe_nova,1,mlp_curva,1127,32,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,2,burndown_ideal,1149,10,1,
+principal,equipe_nova,2,burndown_calibrado,1149,10,1,k=0.3: w=6.5062; b=-1.6211 | k=0.5: w=7.3226; b=-0.7662 | k=0.7: w=8.2100; b=0.1598
+principal,equipe_nova,2,monte_carlo,1149,10,1,
+principal,equipe_nova,2,reg_logistica,1149,10,1,{'m__C': 0.1}
+principal,equipe_nova,2,mlp,1149,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,2,gradient_boosting,1149,10,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,2,mlp_curva,1149,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,3,burndown_ideal,1142,17,0,
+principal,equipe_nova,3,burndown_calibrado,1142,17,0,k=0.3: w=6.4253; b=-1.6060 | k=0.5: w=7.1841; b=-0.7667 | k=0.7: w=8.2374; b=0.1765
+principal,equipe_nova,3,monte_carlo,1142,17,0,
+principal,equipe_nova,3,reg_logistica,1142,17,0,{'m__C': 0.1}
+principal,equipe_nova,3,mlp,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,3,gradient_boosting,1142,17,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,3,mlp_curva,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,4,burndown_ideal,1155,4,1,
+principal,equipe_nova,4,burndown_calibrado,1155,4,1,k=0.3: w=6.4127; b=-1.6306 | k=0.5: w=7.2242; b=-0.7827 | k=0.7: w=8.2236; b=0.1572
+principal,equipe_nova,4,monte_carlo,1155,4,1,
+principal,equipe_nova,4,reg_logistica,1155,4,1,{'m__C': 0.1}
+principal,equipe_nova,4,mlp,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,4,gradient_boosting,1155,4,1,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+principal,equipe_nova,4,mlp_curva,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,5,burndown_ideal,1153,6,0,
+principal,equipe_nova,5,burndown_calibrado,1153,6,0,k=0.3: w=6.4294; b=-1.6143 | k=0.5: w=7.1997; b=-0.7698 | k=0.7: w=8.2524; b=0.1789
+principal,equipe_nova,5,monte_carlo,1153,6,0,
+principal,equipe_nova,5,reg_logistica,1153,6,0,{'m__C': 0.01}
+principal,equipe_nova,5,mlp,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,5,gradient_boosting,1153,6,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,5,mlp_curva,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,6,burndown_ideal,1151,8,0,
+principal,equipe_nova,6,burndown_calibrado,1151,8,0,k=0.3: w=6.4208; b=-1.6146 | k=0.5: w=7.1952; b=-0.7710 | k=0.7: w=8.2528; b=0.1760
+principal,equipe_nova,6,monte_carlo,1151,8,0,
+principal,equipe_nova,6,reg_logistica,1151,8,0,{'m__C': 0.1}
+principal,equipe_nova,6,mlp,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,6,gradient_boosting,1151,8,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,6,mlp_curva,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,7,burndown_ideal,1117,42,0,
+principal,equipe_nova,7,burndown_calibrado,1117,42,0,k=0.3: w=6.5730; b=-1.5638 | k=0.5: w=7.2692; b=-0.7212 | k=0.7: w=8.2556; b=0.2138
+principal,equipe_nova,7,monte_carlo,1117,42,0,
+principal,equipe_nova,7,reg_logistica,1117,42,0,{'m__C': 0.1}
+principal,equipe_nova,7,mlp,1117,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,7,gradient_boosting,1117,42,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,7,mlp_curva,1117,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,8,burndown_ideal,1152,7,0,
+principal,equipe_nova,8,burndown_calibrado,1152,7,0,k=0.3: w=6.5302; b=-1.5957 | k=0.5: w=7.4311; b=-0.7064 | k=0.7: w=8.4295; b=0.2505
+principal,equipe_nova,8,monte_carlo,1152,7,0,
+principal,equipe_nova,8,reg_logistica,1152,7,0,{'m__C': 0.1}
+principal,equipe_nova,8,mlp,1152,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,8,gradient_boosting,1152,7,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,8,mlp_curva,1152,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,9,burndown_ideal,1151,8,1,
+principal,equipe_nova,9,burndown_calibrado,1151,8,1,k=0.3: w=6.5062; b=-1.6153 | k=0.5: w=7.2187; b=-0.7737 | k=0.7: w=8.2529; b=0.1686
+principal,equipe_nova,9,monte_carlo,1151,8,1,
+principal,equipe_nova,9,reg_logistica,1151,8,1,{'m__C': 1.0}
+principal,equipe_nova,9,mlp,1151,8,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,9,gradient_boosting,1151,8,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,9,mlp_curva,1151,8,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,10,burndown_ideal,1158,1,0,
+principal,equipe_nova,10,burndown_calibrado,1158,1,0,k=0.3: w=6.4401; b=-1.6165 | k=0.5: w=7.2093; b=-0.7705 | k=0.7: w=8.2586; b=0.1781
+principal,equipe_nova,10,monte_carlo,1158,1,0,
+principal,equipe_nova,10,reg_logistica,1158,1,0,{'m__C': 1.0}
+principal,equipe_nova,10,mlp,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,10,gradient_boosting,1158,1,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,10,mlp_curva,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,11,burndown_ideal,1156,3,0,
+principal,equipe_nova,11,burndown_calibrado,1156,3,0,k=0.3: w=6.4749; b=-1.6091 | k=0.5: w=7.3117; b=-0.7393 | k=0.7: w=8.3085; b=0.2023
+principal,equipe_nova,11,monte_carlo,1156,3,0,
+principal,equipe_nova,11,reg_logistica,1156,3,0,{'m__C': 10.0}
+principal,equipe_nova,11,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,11,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,11,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,12,burndown_ideal,922,237,2,
+principal,equipe_nova,12,burndown_calibrado,922,237,2,k=0.3: w=6.0011; b=-1.4910 | k=0.5: w=6.7229; b=-0.7287 | k=0.7: w=7.8723; b=0.1702
+principal,equipe_nova,12,monte_carlo,922,237,2,
+principal,equipe_nova,12,reg_logistica,922,237,2,{'m__C': 0.1}
+principal,equipe_nova,12,mlp,922,237,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,12,gradient_boosting,922,237,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,12,mlp_curva,922,237,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,13,burndown_ideal,1154,5,0,
+principal,equipe_nova,13,burndown_calibrado,1154,5,0,k=0.3: w=6.4274; b=-1.6170 | k=0.5: w=7.2035; b=-0.7714 | k=0.7: w=8.2559; b=0.1780
+principal,equipe_nova,13,monte_carlo,1154,5,0,
+principal,equipe_nova,13,reg_logistica,1154,5,0,{'m__C': 0.01}
+principal,equipe_nova,13,mlp,1154,5,0,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,13,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,13,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,14,burndown_ideal,1156,3,2,
+principal,equipe_nova,14,burndown_calibrado,1156,3,2,k=0.3: w=6.4376; b=-1.6327 | k=0.5: w=7.1523; b=-0.7899 | k=0.7: w=8.2306; b=0.1681
+principal,equipe_nova,14,monte_carlo,1156,3,2,
+principal,equipe_nova,14,reg_logistica,1156,3,2,{'m__C': 10.0}
+principal,equipe_nova,14,mlp,1156,3,2,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,14,gradient_boosting,1156,3,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,14,mlp_curva,1156,3,2,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,15,burndown_ideal,1128,31,2,
+principal,equipe_nova,15,burndown_calibrado,1128,31,2,k=0.3: w=6.5450; b=-1.6166 | k=0.5: w=7.2352; b=-0.7669 | k=0.7: w=8.3627; b=0.1872
+principal,equipe_nova,15,monte_carlo,1128,31,2,
+principal,equipe_nova,15,reg_logistica,1128,31,2,{'m__C': 1.0}
+principal,equipe_nova,15,mlp,1128,31,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,15,gradient_boosting,1128,31,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,15,mlp_curva,1128,31,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,16,burndown_ideal,1133,26,1,
+principal,equipe_nova,16,burndown_calibrado,1133,26,1,k=0.3: w=6.4772; b=-1.6132 | k=0.5: w=7.2706; b=-0.7644 | k=0.7: w=8.1866; b=0.1582
+principal,equipe_nova,16,monte_carlo,1133,26,1,
+principal,equipe_nova,16,reg_logistica,1133,26,1,{'m__C': 0.1}
+principal,equipe_nova,16,mlp,1133,26,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,16,gradient_boosting,1133,26,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,16,mlp_curva,1133,26,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,17,burndown_ideal,1158,1,1,
+principal,equipe_nova,17,burndown_calibrado,1158,1,1,k=0.3: w=6.4905; b=-1.6281 | k=0.5: w=7.1785; b=-0.7873 | k=0.7: w=8.2200; b=0.1578
+principal,equipe_nova,17,monte_carlo,1158,1,1,
+principal,equipe_nova,17,reg_logistica,1158,1,1,{'m__C': 0.1}
+principal,equipe_nova,17,mlp,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,17,gradient_boosting,1158,1,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,17,mlp_curva,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,18,burndown_ideal,1154,5,0,
+principal,equipe_nova,18,burndown_calibrado,1154,5,0,k=0.3: w=6.4279; b=-1.6165 | k=0.5: w=7.2028; b=-0.7712 | k=0.7: w=8.2542; b=0.1768
+principal,equipe_nova,18,monte_carlo,1154,5,0,
+principal,equipe_nova,18,reg_logistica,1154,5,0,{'m__C': 0.1}
+principal,equipe_nova,18,mlp,1154,5,0,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,18,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,18,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,19,burndown_ideal,1121,38,1,
+principal,equipe_nova,19,burndown_calibrado,1121,38,1,k=0.3: w=6.4482; b=-1.6065 | k=0.5: w=7.2956; b=-0.7537 | k=0.7: w=8.3245; b=0.1914
+principal,equipe_nova,19,monte_carlo,1121,38,1,
+principal,equipe_nova,19,reg_logistica,1121,38,1,{'m__C': 0.1}
+principal,equipe_nova,19,mlp,1121,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,19,gradient_boosting,1121,38,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,19,mlp_curva,1121,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,20,burndown_ideal,1154,5,0,
+principal,equipe_nova,20,burndown_calibrado,1154,5,0,k=0.3: w=6.4721; b=-1.6070 | k=0.5: w=7.2188; b=-0.7630 | k=0.7: w=8.3588; b=0.2211
+principal,equipe_nova,20,monte_carlo,1154,5,0,
+principal,equipe_nova,20,reg_logistica,1154,5,0,{'m__C': 0.1}
+principal,equipe_nova,20,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,20,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,20,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,21,burndown_ideal,1157,2,0,
+principal,equipe_nova,21,burndown_calibrado,1157,2,0,k=0.3: w=6.4343; b=-1.6173 | k=0.5: w=7.2068; b=-0.7709 | k=0.7: w=8.2565; b=0.1783
+principal,equipe_nova,21,monte_carlo,1157,2,0,
+principal,equipe_nova,21,reg_logistica,1157,2,0,{'m__C': 0.1}
+principal,equipe_nova,21,mlp,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,21,gradient_boosting,1157,2,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,21,mlp_curva,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,22,burndown_ideal,1119,40,2,
+principal,equipe_nova,22,burndown_calibrado,1119,40,2,k=0.3: w=6.3476; b=-1.6221 | k=0.5: w=7.1851; b=-0.7752 | k=0.7: w=8.3164; b=0.1816
+principal,equipe_nova,22,monte_carlo,1119,40,2,
+principal,equipe_nova,22,reg_logistica,1119,40,2,{'m__C': 0.1}
+principal,equipe_nova,22,mlp,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,22,gradient_boosting,1119,40,2,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+principal,equipe_nova,22,mlp_curva,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,23,burndown_ideal,1065,94,3,
+principal,equipe_nova,23,burndown_calibrado,1065,94,3,k=0.3: w=6.5623; b=-1.5607 | k=0.5: w=7.2527; b=-0.7156 | k=0.7: w=8.2870; b=0.2211
+principal,equipe_nova,23,monte_carlo,1065,94,3,
+principal,equipe_nova,23,reg_logistica,1065,94,3,{'m__C': 0.1}
+principal,equipe_nova,23,mlp,1065,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,23,gradient_boosting,1065,94,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,23,mlp_curva,1065,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,24,burndown_ideal,1035,124,25,
+principal,equipe_nova,24,burndown_calibrado,1035,124,25,k=0.3: w=6.5504; b=-1.8181 | k=0.5: w=7.7173; b=-0.9032 | k=0.7: w=8.2090; b=0.0219
+principal,equipe_nova,24,monte_carlo,1035,124,25,
+principal,equipe_nova,24,reg_logistica,1035,124,25,{'m__C': 0.01}
+principal,equipe_nova,24,mlp,1035,124,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+principal,equipe_nova,24,gradient_boosting,1035,124,25,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,24,mlp_curva,1035,124,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,25,burndown_ideal,1156,3,0,
+principal,equipe_nova,25,burndown_calibrado,1156,3,0,k=0.3: w=6.4324; b=-1.6171 | k=0.5: w=7.2061; b=-0.7712 | k=0.7: w=8.2579; b=0.1780
+principal,equipe_nova,25,monte_carlo,1156,3,0,
+principal,equipe_nova,25,reg_logistica,1156,3,0,{'m__C': 1.0}
+principal,equipe_nova,25,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,25,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,25,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,26,burndown_ideal,1122,37,20,
+principal,equipe_nova,26,burndown_calibrado,1122,37,20,k=0.3: w=5.9432; b=-1.7792 | k=0.5: w=6.9339; b=-0.9096 | k=0.7: w=8.0107; b=0.0592
+principal,equipe_nova,26,monte_carlo,1122,37,20,
+principal,equipe_nova,26,reg_logistica,1122,37,20,{'m__C': 0.1}
+principal,equipe_nova,26,mlp,1122,37,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,26,gradient_boosting,1122,37,20,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,26,mlp_curva,1122,37,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,27,burndown_ideal,1140,19,1,
+principal,equipe_nova,27,burndown_calibrado,1140,19,1,k=0.3: w=6.4327; b=-1.6144 | k=0.5: w=7.1971; b=-0.7664 | k=0.7: w=8.1826; b=0.1711
+principal,equipe_nova,27,monte_carlo,1140,19,1,
+principal,equipe_nova,27,reg_logistica,1140,19,1,{'m__C': 0.1}
+principal,equipe_nova,27,mlp,1140,19,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,27,gradient_boosting,1140,19,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,27,mlp_curva,1140,19,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,28,burndown_ideal,1110,49,9,
+principal,equipe_nova,28,burndown_calibrado,1110,49,9,k=0.3: w=6.6050; b=-1.6783 | k=0.5: w=7.1353; b=-0.8487 | k=0.7: w=8.6989; b=0.2026
+principal,equipe_nova,28,monte_carlo,1110,49,9,
+principal,equipe_nova,28,reg_logistica,1110,49,9,{'m__C': 0.1}
+principal,equipe_nova,28,mlp,1110,49,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,28,gradient_boosting,1110,49,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,28,mlp_curva,1110,49,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,29,burndown_ideal,1029,130,8,
+principal,equipe_nova,29,burndown_calibrado,1029,130,8,k=0.3: w=6.6445; b=-1.5730 | k=0.5: w=7.2467; b=-0.7385 | k=0.7: w=8.3097; b=0.1759
+principal,equipe_nova,29,monte_carlo,1029,130,8,
+principal,equipe_nova,29,reg_logistica,1029,130,8,{'m__C': 0.1}
+principal,equipe_nova,29,mlp,1029,130,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,29,gradient_boosting,1029,130,8,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,29,mlp_curva,1029,130,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,30,burndown_ideal,1061,98,6,
+principal,equipe_nova,30,burndown_calibrado,1061,98,6,k=0.3: w=6.2259; b=-1.5578 | k=0.5: w=6.9823; b=-0.7425 | k=0.7: w=7.9769; b=0.1736
+principal,equipe_nova,30,monte_carlo,1061,98,6,
+principal,equipe_nova,30,reg_logistica,1061,98,6,{'m__C': 0.1}
+principal,equipe_nova,30,mlp,1061,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,30,gradient_boosting,1061,98,6,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,30,mlp_curva,1061,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_nova,31,burndown_ideal,1147,12,1,
+principal,equipe_nova,31,burndown_calibrado,1147,12,1,k=0.3: w=6.4113; b=-1.6181 | k=0.5: w=7.1789; b=-0.7657 | k=0.7: w=8.2338; b=0.1821
+principal,equipe_nova,31,monte_carlo,1147,12,1,
+principal,equipe_nova,31,reg_logistica,1147,12,1,{'m__C': 0.1}
+principal,equipe_nova,31,mlp,1147,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,31,gradient_boosting,1147,12,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,31,mlp_curva,1147,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,32,burndown_ideal,1104,55,11,
+principal,equipe_nova,32,burndown_calibrado,1104,55,11,k=0.3: w=6.2056; b=-1.6912 | k=0.5: w=7.1860; b=-0.8233 | k=0.7: w=8.4839; b=0.1827
+principal,equipe_nova,32,monte_carlo,1104,55,11,
+principal,equipe_nova,32,reg_logistica,1104,55,11,{'m__C': 0.1}
+principal,equipe_nova,32,mlp,1104,55,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_nova,32,gradient_boosting,1104,55,11,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_nova,32,mlp_curva,1104,55,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_com_historico,0,burndown_ideal,571,116,7,
+principal,equipe_com_historico,0,burndown_calibrado,571,116,7,k=0.3: w=6.2938; b=-1.3558 | k=0.5: w=7.0639; b=-0.6262 | k=0.7: w=7.4608; b=0.1251
+principal,equipe_com_historico,0,monte_carlo,571,116,7,
+principal,equipe_com_historico,0,reg_logistica,571,116,7,{'m__C': 0.1}
+principal,equipe_com_historico,0,mlp,571,116,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_com_historico,0,gradient_boosting,571,116,7,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_com_historico,0,mlp_curva,571,116,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_com_historico,1,burndown_ideal,685,116,8,
+principal,equipe_com_historico,1,burndown_calibrado,685,116,8,k=0.3: w=6.5300; b=-1.4217 | k=0.5: w=7.1565; b=-0.6492 | k=0.7: w=7.8863; b=0.1877
+principal,equipe_com_historico,1,monte_carlo,685,116,8,
+principal,equipe_com_historico,1,reg_logistica,685,116,8,{'m__C': 0.1}
+principal,equipe_com_historico,1,mlp,685,116,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_com_historico,1,gradient_boosting,685,116,8,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_com_historico,1,mlp_curva,685,116,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
 principal,equipe_com_historico,2,burndown_ideal,799,116,3,
-principal,equipe_com_historico,2,burndown_calibrado,799,116,3,w=6.457; b=-0.676
+principal,equipe_com_historico,2,burndown_calibrado,799,116,3,k=0.3: w=6.6319; b=-1.4353 | k=0.5: w=7.1812; b=-0.6549 | k=0.7: w=8.1371; b=0.2241
 principal,equipe_com_historico,2,monte_carlo,799,116,3,
 principal,equipe_com_historico,2,reg_logistica,799,116,3,{'m__C': 0.1}
 principal,equipe_com_historico,2,mlp,799,116,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
 principal,equipe_com_historico,2,gradient_boosting,799,116,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
 principal,equipe_com_historico,2,mlp_curva,799,116,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_com_historico,3,burndown_ideal,918,116,10,
-principal,equipe_com_historico,3,burndown_calibrado,918,116,10,w=6.661; b=-0.734
-principal,equipe_com_historico,3,monte_carlo,918,116,10,
-principal,equipe_com_historico,3,reg_logistica,918,116,10,{'m__C': 0.1}
-principal,equipe_com_historico,3,mlp,918,116,10,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-principal,equipe_com_historico,3,gradient_boosting,918,116,10,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-principal,equipe_com_historico,3,mlp_curva,918,116,10,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+principal,equipe_com_historico,3,burndown_ideal,918,116,7,
+principal,equipe_com_historico,3,burndown_calibrado,918,116,7,k=0.3: w=6.8091; b=-1.5023 | k=0.5: w=7.3945; b=-0.6888 | k=0.7: w=8.3445; b=0.2160
+principal,equipe_com_historico,3,monte_carlo,918,116,7,
+principal,equipe_com_historico,3,reg_logistica,918,116,7,{'m__C': 0.1}
+principal,equipe_com_historico,3,mlp,918,116,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_com_historico,3,gradient_boosting,918,116,7,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+principal,equipe_com_historico,3,mlp_curva,918,116,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
 principal,equipe_com_historico,4,burndown_ideal,1040,116,1,
-principal,equipe_com_historico,4,burndown_calibrado,1040,116,1,w=6.348; b=-0.761
+principal,equipe_com_historico,4,burndown_calibrado,1040,116,1,k=0.3: w=6.4455; b=-1.5277 | k=0.5: w=7.0456; b=-0.7327 | k=0.7: w=8.1301; b=0.1973
 principal,equipe_com_historico,4,monte_carlo,1040,116,1,
 principal,equipe_com_historico,4,reg_logistica,1040,116,1,{'m__C': 0.1}
-principal,equipe_com_historico,4,mlp,1040,116,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+principal,equipe_com_historico,4,mlp,1040,116,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
 principal,equipe_com_historico,4,gradient_boosting,1040,116,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
 principal,equipe_com_historico,4,mlp_curva,1040,116,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,0,burndown_ideal,701,458,79,
-L70,equipe_nova,0,burndown_calibrado,701,458,79,w=6.034; b=-0.455
-L70,equipe_nova,0,monte_carlo,701,458,79,
-L70,equipe_nova,0,reg_logistica,701,458,79,{'m__C': 0.1}
-L70,equipe_nova,0,mlp,701,458,79,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-L70,equipe_nova,0,gradient_boosting,701,458,79,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L70,equipe_nova,0,mlp_curva,701,458,79,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,1,burndown_ideal,980,179,27,
-L70,equipe_nova,1,burndown_calibrado,980,179,27,w=6.739; b=-0.147
-L70,equipe_nova,1,monte_carlo,980,179,27,
-L70,equipe_nova,1,reg_logistica,980,179,27,{'m__C': 0.1}
-L70,equipe_nova,1,mlp,980,179,27,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-L70,equipe_nova,1,gradient_boosting,980,179,27,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L70,equipe_nova,1,mlp_curva,980,179,27,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,2,burndown_ideal,994,165,36,
-L70,equipe_nova,2,burndown_calibrado,994,165,36,w=6.167; b=-0.326
-L70,equipe_nova,2,monte_carlo,994,165,36,
-L70,equipe_nova,2,reg_logistica,994,165,36,{'m__C': 0.1}
-L70,equipe_nova,2,mlp,994,165,36,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,2,gradient_boosting,994,165,36,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L70,equipe_nova,2,mlp_curva,994,165,36,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,3,burndown_ideal,875,284,26,
-L70,equipe_nova,3,burndown_calibrado,875,284,26,w=6.745; b=-0.021
-L70,equipe_nova,3,monte_carlo,875,284,26,
-L70,equipe_nova,3,reg_logistica,875,284,26,{'m__C': 10.0}
-L70,equipe_nova,3,mlp,875,284,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-L70,equipe_nova,3,gradient_boosting,875,284,26,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L70,equipe_nova,3,mlp_curva,875,284,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,4,burndown_ideal,1086,73,16,
-L70,equipe_nova,4,burndown_calibrado,1086,73,16,w=6.603; b=-0.244
-L70,equipe_nova,4,monte_carlo,1086,73,16,
-L70,equipe_nova,4,reg_logistica,1086,73,16,{'m__C': 10.0}
-L70,equipe_nova,4,mlp,1086,73,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L70,equipe_nova,4,gradient_boosting,1086,73,16,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L70,equipe_nova,4,mlp_curva,1086,73,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L60,equipe_nova,0,burndown_ideal,1091,68,26,
-L60,equipe_nova,0,burndown_calibrado,1091,68,26,w=6.122; b=0.431
-L60,equipe_nova,0,monte_carlo,1091,68,26,
-L60,equipe_nova,0,reg_logistica,1091,68,26,{'m__C': 10.0}
-L60,equipe_nova,0,mlp,1091,68,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-L60,equipe_nova,0,gradient_boosting,1091,68,26,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
-L60,equipe_nova,0,mlp_curva,1091,68,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L60,equipe_nova,1,burndown_ideal,715,444,119,
-L60,equipe_nova,1,burndown_calibrado,715,444,119,w=5.880; b=0.386
-L60,equipe_nova,1,monte_carlo,715,444,119,
-L60,equipe_nova,1,reg_logistica,715,444,119,{'m__C': 0.1}
-L60,equipe_nova,1,mlp,715,444,119,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
-L60,equipe_nova,1,gradient_boosting,715,444,119,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L60,equipe_nova,1,mlp_curva,715,444,119,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L60,equipe_nova,2,burndown_ideal,1023,136,40,
-L60,equipe_nova,2,burndown_calibrado,1023,136,40,w=6.572; b=0.557
-L60,equipe_nova,2,monte_carlo,1023,136,40,
-L60,equipe_nova,2,reg_logistica,1023,136,40,{'m__C': 10.0}
-L60,equipe_nova,2,mlp,1023,136,40,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-L60,equipe_nova,2,gradient_boosting,1023,136,40,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
-L60,equipe_nova,2,mlp_curva,1023,136,40,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-L60,equipe_nova,3,burndown_ideal,1032,127,29,
-L60,equipe_nova,3,burndown_calibrado,1032,127,29,w=6.362; b=0.528
-L60,equipe_nova,3,monte_carlo,1032,127,29,
-L60,equipe_nova,3,reg_logistica,1032,127,29,{'m__C': 1.0}
-L60,equipe_nova,3,mlp,1032,127,29,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-L60,equipe_nova,3,gradient_boosting,1032,127,29,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
-L60,equipe_nova,3,mlp_curva,1032,127,29,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-L60,equipe_nova,4,burndown_ideal,775,384,78,
-L60,equipe_nova,4,burndown_calibrado,775,384,78,w=6.283; b=0.604
-L60,equipe_nova,4,monte_carlo,775,384,78,
-L60,equipe_nova,4,reg_logistica,775,384,78,{'m__C': 1.0}
-L60,equipe_nova,4,mlp,775,384,78,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-L60,equipe_nova,4,gradient_boosting,775,384,78,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-L60,equipe_nova,4,mlp_curva,775,384,78,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
-itens,equipe_nova,0,burndown_ideal,1553,474,73,
-itens,equipe_nova,0,burndown_calibrado,1553,474,73,w=7.546; b=-0.868
-itens,equipe_nova,0,monte_carlo,1553,474,73,
-itens,equipe_nova,0,reg_logistica,1553,474,73,{'m__C': 1.0}
-itens,equipe_nova,0,mlp,1553,474,73,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-itens,equipe_nova,0,gradient_boosting,1553,474,73,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
-itens,equipe_nova,0,mlp_curva,1553,474,73,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-itens,equipe_nova,1,burndown_ideal,1457,570,36,
-itens,equipe_nova,1,burndown_calibrado,1457,570,36,w=6.978; b=-0.726
-itens,equipe_nova,1,monte_carlo,1457,570,36,
-itens,equipe_nova,1,reg_logistica,1457,570,36,{'m__C': 1.0}
-itens,equipe_nova,1,mlp,1457,570,36,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-itens,equipe_nova,1,gradient_boosting,1457,570,36,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
-itens,equipe_nova,1,mlp_curva,1457,570,36,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-itens,equipe_nova,2,burndown_ideal,1784,243,70,
-itens,equipe_nova,2,burndown_calibrado,1784,243,70,w=6.801; b=-0.897
-itens,equipe_nova,2,monte_carlo,1784,243,70,
-itens,equipe_nova,2,reg_logistica,1784,243,70,{'m__C': 10.0}
-itens,equipe_nova,2,mlp,1784,243,70,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-itens,equipe_nova,2,gradient_boosting,1784,243,70,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-itens,equipe_nova,2,mlp_curva,1784,243,70,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-itens,equipe_nova,3,burndown_ideal,1625,402,41,
-itens,equipe_nova,3,burndown_calibrado,1625,402,41,w=7.670; b=-0.714
-itens,equipe_nova,3,monte_carlo,1625,402,41,
-itens,equipe_nova,3,reg_logistica,1625,402,41,{'m__C': 1.0}
-itens,equipe_nova,3,mlp,1625,402,41,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-itens,equipe_nova,3,gradient_boosting,1625,402,41,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-itens,equipe_nova,3,mlp_curva,1625,402,41,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-itens,equipe_nova,4,burndown_ideal,1689,338,43,
-itens,equipe_nova,4,burndown_calibrado,1689,338,43,w=7.018; b=-0.772
-itens,equipe_nova,4,monte_carlo,1689,338,43,
-itens,equipe_nova,4,reg_logistica,1689,338,43,{'m__C': 10.0}
-itens,equipe_nova,4,mlp,1689,338,43,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-itens,equipe_nova,4,gradient_boosting,1689,338,43,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
-itens,equipe_nova,4,mlp_curva,1689,338,43,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,0,burndown_ideal,731,191,15,
-sem_DM,equipe_nova,0,burndown_calibrado,731,191,15,w=5.956; b=-0.622
-sem_DM,equipe_nova,0,monte_carlo,731,191,15,
-sem_DM,equipe_nova,0,reg_logistica,731,191,15,{'m__C': 0.1}
-sem_DM,equipe_nova,0,mlp,731,191,15,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
-sem_DM,equipe_nova,0,gradient_boosting,731,191,15,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-sem_DM,equipe_nova,0,mlp_curva,731,191,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,1,burndown_ideal,797,125,26,
-sem_DM,equipe_nova,1,burndown_calibrado,797,125,26,w=5.784; b=-0.781
-sem_DM,equipe_nova,1,monte_carlo,797,125,26,
-sem_DM,equipe_nova,1,reg_logistica,797,125,26,{'m__C': 0.1}
-sem_DM,equipe_nova,1,mlp,797,125,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,1,gradient_boosting,797,125,26,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
-sem_DM,equipe_nova,1,mlp_curva,797,125,26,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,2,burndown_ideal,677,245,16,
-sem_DM,equipe_nova,2,burndown_calibrado,677,245,16,w=6.133; b=-0.546
-sem_DM,equipe_nova,2,monte_carlo,677,245,16,
-sem_DM,equipe_nova,2,reg_logistica,677,245,16,{'m__C': 0.1}
-sem_DM,equipe_nova,2,mlp,677,245,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
-sem_DM,equipe_nova,2,gradient_boosting,677,245,16,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-sem_DM,equipe_nova,2,mlp_curva,677,245,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,3,burndown_ideal,709,213,32,
-sem_DM,equipe_nova,3,burndown_calibrado,709,213,32,w=6.288; b=-0.819
-sem_DM,equipe_nova,3,monte_carlo,709,213,32,
-sem_DM,equipe_nova,3,reg_logistica,709,213,32,{'m__C': 0.1}
-sem_DM,equipe_nova,3,mlp,709,213,32,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
-sem_DM,equipe_nova,3,gradient_boosting,709,213,32,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-sem_DM,equipe_nova,3,mlp_curva,709,213,32,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
-sem_DM,equipe_nova,4,burndown_ideal,774,148,34,
-sem_DM,equipe_nova,4,burndown_calibrado,774,148,34,w=6.035; b=-0.909
-sem_DM,equipe_nova,4,monte_carlo,774,148,34,
-sem_DM,equipe_nova,4,reg_logistica,774,148,34,{'m__C': 0.1}
-sem_DM,equipe_nova,4,mlp,774,148,34,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
-sem_DM,equipe_nova,4,gradient_boosting,774,148,34,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
-sem_DM,equipe_nova,4,mlp_curva,774,148,34,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,0,burndown_ideal,1152,7,1,
+L70,equipe_nova,0,burndown_calibrado,1152,7,1,k=0.3: w=6.6510; b=-0.9339 | k=0.5: w=7.4076; b=0.0180 | k=0.7: w=8.6219; b=1.1621
+L70,equipe_nova,0,monte_carlo,1152,7,1,
+L70,equipe_nova,0,reg_logistica,1152,7,1,{'m__C': 0.1}
+L70,equipe_nova,0,mlp,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,0,gradient_boosting,1152,7,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,0,mlp_curva,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,1,burndown_ideal,1127,32,4,
+L70,equipe_nova,1,burndown_calibrado,1127,32,4,k=0.3: w=6.5369; b=-0.9647 | k=0.5: w=7.1983; b=-0.0457 | k=0.7: w=8.4518; b=1.0868
+L70,equipe_nova,1,monte_carlo,1127,32,4,
+L70,equipe_nova,1,reg_logistica,1127,32,4,{'m__C': 0.1}
+L70,equipe_nova,1,mlp,1127,32,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,1,gradient_boosting,1127,32,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,1,mlp_curva,1127,32,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,2,burndown_ideal,1149,10,1,
+L70,equipe_nova,2,burndown_calibrado,1149,10,1,k=0.3: w=6.4798; b=-0.9678 | k=0.5: w=7.3381; b=-0.0172 | k=0.7: w=8.4339; b=1.0828
+L70,equipe_nova,2,monte_carlo,1149,10,1,
+L70,equipe_nova,2,reg_logistica,1149,10,1,{'m__C': 0.1}
+L70,equipe_nova,2,mlp,1149,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,2,gradient_boosting,1149,10,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,2,mlp_curva,1149,10,1,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,3,burndown_ideal,1142,17,0,
+L70,equipe_nova,3,burndown_calibrado,1142,17,0,k=0.3: w=6.4324; b=-0.9563 | k=0.5: w=7.2438; b=-0.0208 | k=0.7: w=8.4436; b=1.0911
+L70,equipe_nova,3,monte_carlo,1142,17,0,
+L70,equipe_nova,3,reg_logistica,1142,17,0,{'m__C': 0.1}
+L70,equipe_nova,3,mlp,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,3,gradient_boosting,1142,17,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,3,mlp_curva,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,4,burndown_ideal,1155,4,1,
+L70,equipe_nova,4,burndown_calibrado,1155,4,1,k=0.3: w=6.4037; b=-0.9799 | k=0.5: w=7.2628; b=-0.0354 | k=0.7: w=8.4403; b=1.0785
+L70,equipe_nova,4,monte_carlo,1155,4,1,
+L70,equipe_nova,4,reg_logistica,1155,4,1,{'m__C': 0.1}
+L70,equipe_nova,4,mlp,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,4,gradient_boosting,1155,4,1,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L70,equipe_nova,4,mlp_curva,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,5,burndown_ideal,1153,6,0,
+L70,equipe_nova,5,burndown_calibrado,1153,6,0,k=0.3: w=6.4291; b=-0.9665 | k=0.5: w=7.2580; b=-0.0246 | k=0.7: w=8.4683; b=1.0969
+L70,equipe_nova,5,monte_carlo,1153,6,0,
+L70,equipe_nova,5,reg_logistica,1153,6,0,{'m__C': 0.1}
+L70,equipe_nova,5,mlp,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,5,gradient_boosting,1153,6,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,5,mlp_curva,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,6,burndown_ideal,1151,8,0,
+L70,equipe_nova,6,burndown_calibrado,1151,8,0,k=0.3: w=6.4163; b=-0.9674 | k=0.5: w=7.2494; b=-0.0269 | k=0.7: w=8.4601; b=1.0906
+L70,equipe_nova,6,monte_carlo,1151,8,0,
+L70,equipe_nova,6,reg_logistica,1151,8,0,{'m__C': 0.1}
+L70,equipe_nova,6,mlp,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,6,gradient_boosting,1151,8,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,6,mlp_curva,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,7,burndown_ideal,1117,42,1,
+L70,equipe_nova,7,burndown_calibrado,1117,42,1,k=0.3: w=6.6808; b=-0.9071 | k=0.5: w=7.4831; b=0.0528 | k=0.7: w=8.7267; b=1.1999
+L70,equipe_nova,7,monte_carlo,1117,42,1,
+L70,equipe_nova,7,reg_logistica,1117,42,1,{'m__C': 1.0}
+L70,equipe_nova,7,mlp,1117,42,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,7,gradient_boosting,1117,42,1,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L70,equipe_nova,7,mlp_curva,1117,42,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,8,burndown_ideal,1152,7,1,
+L70,equipe_nova,8,burndown_calibrado,1152,7,1,k=0.3: w=6.5138; b=-0.9560 | k=0.5: w=7.3820; b=0.0143 | k=0.7: w=8.6029; b=1.1526
+L70,equipe_nova,8,monte_carlo,1152,7,1,
+L70,equipe_nova,8,reg_logistica,1152,7,1,{'m__C': 0.1}
+L70,equipe_nova,8,mlp,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,8,gradient_boosting,1152,7,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,8,mlp_curva,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,9,burndown_ideal,1151,8,2,
+L70,equipe_nova,9,burndown_calibrado,1151,8,2,k=0.3: w=6.4240; b=-0.9775 | k=0.5: w=7.2195; b=-0.0436 | k=0.7: w=8.4243; b=1.0677
+L70,equipe_nova,9,monte_carlo,1151,8,2,
+L70,equipe_nova,9,reg_logistica,1151,8,2,{'m__C': 1.0}
+L70,equipe_nova,9,mlp,1151,8,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,9,gradient_boosting,1151,8,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,9,mlp_curva,1151,8,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,10,burndown_ideal,1158,1,0,
+L70,equipe_nova,10,burndown_calibrado,1158,1,0,k=0.3: w=6.4416; b=-0.9688 | k=0.5: w=7.2691; b=-0.0251 | k=0.7: w=8.4729; b=1.0933
+L70,equipe_nova,10,monte_carlo,1158,1,0,
+L70,equipe_nova,10,reg_logistica,1158,1,0,{'m__C': 0.1}
+L70,equipe_nova,10,mlp,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,10,gradient_boosting,1158,1,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,10,mlp_curva,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,11,burndown_ideal,1156,3,0,
+L70,equipe_nova,11,burndown_calibrado,1156,3,0,k=0.3: w=6.4884; b=-0.9591 | k=0.5: w=7.4040; b=0.0170 | k=0.7: w=8.5631; b=1.1332
+L70,equipe_nova,11,monte_carlo,1156,3,0,
+L70,equipe_nova,11,reg_logistica,1156,3,0,{'m__C': 0.1}
+L70,equipe_nova,11,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,11,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,11,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,12,burndown_ideal,922,237,4,
+L70,equipe_nova,12,burndown_calibrado,922,237,4,k=0.3: w=6.0269; b=-0.8304 | k=0.5: w=6.8387; b=0.0365 | k=0.7: w=8.1199; b=1.1063
+L70,equipe_nova,12,monte_carlo,922,237,4,
+L70,equipe_nova,12,reg_logistica,922,237,4,{'m__C': 1.0}
+L70,equipe_nova,12,mlp,922,237,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,12,gradient_boosting,922,237,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,12,mlp_curva,922,237,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,13,burndown_ideal,1154,5,0,
+L70,equipe_nova,13,burndown_calibrado,1154,5,0,k=0.3: w=6.4217; b=-0.9704 | k=0.5: w=7.2593; b=-0.0272 | k=0.7: w=8.4678; b=1.0921
+L70,equipe_nova,13,monte_carlo,1154,5,0,
+L70,equipe_nova,13,reg_logistica,1154,5,0,{'m__C': 0.1}
+L70,equipe_nova,13,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,13,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,13,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,14,burndown_ideal,1156,3,2,
+L70,equipe_nova,14,burndown_calibrado,1156,3,2,k=0.3: w=6.4254; b=-0.9798 | k=0.5: w=7.2309; b=-0.0387 | k=0.7: w=8.4616; b=1.0887
+L70,equipe_nova,14,monte_carlo,1156,3,2,
+L70,equipe_nova,14,reg_logistica,1156,3,2,{'m__C': 0.01}
+L70,equipe_nova,14,mlp,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,14,gradient_boosting,1156,3,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,14,mlp_curva,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,15,burndown_ideal,1128,31,7,
+L70,equipe_nova,15,burndown_calibrado,1128,31,7,k=0.3: w=6.5201; b=-1.0015 | k=0.5: w=7.3797; b=-0.0394 | k=0.7: w=8.7150; b=1.1079
+L70,equipe_nova,15,monte_carlo,1128,31,7,
+L70,equipe_nova,15,reg_logistica,1128,31,7,{'m__C': 0.1}
+L70,equipe_nova,15,mlp,1128,31,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,15,gradient_boosting,1128,31,7,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L70,equipe_nova,15,mlp_curva,1128,31,7,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,16,burndown_ideal,1133,26,2,
+L70,equipe_nova,16,burndown_calibrado,1133,26,2,k=0.3: w=6.4559; b=-0.9677 | k=0.5: w=7.3332; b=-0.0170 | k=0.7: w=8.4847; b=1.0906
+L70,equipe_nova,16,monte_carlo,1133,26,2,
+L70,equipe_nova,16,reg_logistica,1133,26,2,{'m__C': 0.1}
+L70,equipe_nova,16,mlp,1133,26,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,16,gradient_boosting,1133,26,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,16,mlp_curva,1133,26,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,17,burndown_ideal,1158,1,1,
+L70,equipe_nova,17,burndown_calibrado,1158,1,1,k=0.3: w=6.4687; b=-0.9761 | k=0.5: w=7.2400; b=-0.0382 | k=0.7: w=8.4469; b=1.0809
+L70,equipe_nova,17,monte_carlo,1158,1,1,
+L70,equipe_nova,17,reg_logistica,1158,1,1,{'m__C': 0.1}
+L70,equipe_nova,17,mlp,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,17,gradient_boosting,1158,1,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,17,mlp_curva,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,18,burndown_ideal,1154,5,0,
+L70,equipe_nova,18,burndown_calibrado,1154,5,0,k=0.3: w=6.4233; b=-0.9696 | k=0.5: w=7.2588; b=-0.0269 | k=0.7: w=8.4646; b=1.0926
+L70,equipe_nova,18,monte_carlo,1154,5,0,
+L70,equipe_nova,18,reg_logistica,1154,5,0,{'m__C': 0.1}
+L70,equipe_nova,18,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,18,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L70,equipe_nova,18,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,19,burndown_ideal,1121,38,2,
+L70,equipe_nova,19,burndown_calibrado,1121,38,2,k=0.3: w=6.4143; b=-0.9620 | k=0.5: w=7.3468; b=-0.0063 | k=0.7: w=8.6047; b=1.1291
+L70,equipe_nova,19,monte_carlo,1121,38,2,
+L70,equipe_nova,19,reg_logistica,1121,38,2,{'m__C': 1.0}
+L70,equipe_nova,19,mlp,1121,38,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,19,gradient_boosting,1121,38,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,19,mlp_curva,1121,38,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,20,burndown_ideal,1154,5,1,
+L70,equipe_nova,20,burndown_calibrado,1154,5,1,k=0.3: w=6.4675; b=-0.9677 | k=0.5: w=7.3018; b=-0.0220 | k=0.7: w=8.4876; b=1.1059
+L70,equipe_nova,20,monte_carlo,1154,5,1,
+L70,equipe_nova,20,reg_logistica,1154,5,1,{'m__C': 1.0}
+L70,equipe_nova,20,mlp,1154,5,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,20,gradient_boosting,1154,5,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,20,mlp_curva,1154,5,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,21,burndown_ideal,1157,2,0,
+L70,equipe_nova,21,burndown_calibrado,1157,2,0,k=0.3: w=6.4320; b=-0.9702 | k=0.5: w=7.2648; b=-0.0260 | k=0.7: w=8.4699; b=1.0930
+L70,equipe_nova,21,monte_carlo,1157,2,0,
+L70,equipe_nova,21,reg_logistica,1157,2,0,{'m__C': 0.1}
+L70,equipe_nova,21,mlp,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,21,gradient_boosting,1157,2,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,21,mlp_curva,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,22,burndown_ideal,1119,40,2,
+L70,equipe_nova,22,burndown_calibrado,1119,40,2,k=0.3: w=6.3318; b=-0.9659 | k=0.5: w=7.2136; b=-0.0274 | k=0.7: w=8.4782; b=1.0989
+L70,equipe_nova,22,monte_carlo,1119,40,2,
+L70,equipe_nova,22,reg_logistica,1119,40,2,{'m__C': 0.1}
+L70,equipe_nova,22,mlp,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,22,gradient_boosting,1119,40,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,22,mlp_curva,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,23,burndown_ideal,1065,94,4,
+L70,equipe_nova,23,burndown_calibrado,1065,94,4,k=0.3: w=6.6356; b=-0.8840 | k=0.5: w=7.4305; b=0.0797 | k=0.7: w=8.5129; b=1.1790
+L70,equipe_nova,23,monte_carlo,1065,94,4,
+L70,equipe_nova,23,reg_logistica,1065,94,4,{'m__C': 0.1}
+L70,equipe_nova,23,mlp,1065,94,4,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,23,gradient_boosting,1065,94,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,23,mlp_curva,1065,94,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,24,burndown_ideal,1035,124,41,
+L70,equipe_nova,24,burndown_calibrado,1035,124,41,k=0.3: w=6.5852; b=-1.1813 | k=0.5: w=7.5505; b=-0.1870 | k=0.7: w=8.4009; b=0.8930
+L70,equipe_nova,24,monte_carlo,1035,124,41,
+L70,equipe_nova,24,reg_logistica,1035,124,41,{'m__C': 0.01}
+L70,equipe_nova,24,mlp,1035,124,41,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,24,gradient_boosting,1035,124,41,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,24,mlp_curva,1035,124,41,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,25,burndown_ideal,1156,3,0,
+L70,equipe_nova,25,burndown_calibrado,1156,3,0,k=0.3: w=6.4292; b=-0.9701 | k=0.5: w=7.2633; b=-0.0266 | k=0.7: w=8.4709; b=1.0926
+L70,equipe_nova,25,monte_carlo,1156,3,0,
+L70,equipe_nova,25,reg_logistica,1156,3,0,{'m__C': 0.1}
+L70,equipe_nova,25,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,25,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,25,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,26,burndown_ideal,1122,37,22,
+L70,equipe_nova,26,burndown_calibrado,1122,37,22,k=0.3: w=5.9477; b=-1.0927 | k=0.5: w=7.0372; b=-0.1194 | k=0.7: w=8.3313; b=1.0295
+L70,equipe_nova,26,monte_carlo,1122,37,22,
+L70,equipe_nova,26,reg_logistica,1122,37,22,{'m__C': 0.1}
+L70,equipe_nova,26,mlp,1122,37,22,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,26,gradient_boosting,1122,37,22,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,26,mlp_curva,1122,37,22,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,27,burndown_ideal,1140,19,2,
+L70,equipe_nova,27,burndown_calibrado,1140,19,2,k=0.3: w=6.4215; b=-0.9694 | k=0.5: w=7.2443; b=-0.0245 | k=0.7: w=8.4384; b=1.0959
+L70,equipe_nova,27,monte_carlo,1140,19,2,
+L70,equipe_nova,27,reg_logistica,1140,19,2,{'m__C': 0.01}
+L70,equipe_nova,27,mlp,1140,19,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,27,gradient_boosting,1140,19,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,27,mlp_curva,1140,19,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,28,burndown_ideal,1110,49,13,
+L70,equipe_nova,28,burndown_calibrado,1110,49,13,k=0.3: w=6.6812; b=-1.0066 | k=0.5: w=7.3247; b=-0.0716 | k=0.7: w=8.6580; b=1.0885
+L70,equipe_nova,28,monte_carlo,1110,49,13,
+L70,equipe_nova,28,reg_logistica,1110,49,13,{'m__C': 0.01}
+L70,equipe_nova,28,mlp,1110,49,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,28,gradient_boosting,1110,49,13,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,28,mlp_curva,1110,49,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,29,burndown_ideal,1029,130,12,
+L70,equipe_nova,29,burndown_calibrado,1029,130,12,k=0.3: w=6.5520; b=-0.9174 | k=0.5: w=7.2050; b=0.0001 | k=0.7: w=8.4728; b=1.0993
+L70,equipe_nova,29,monte_carlo,1029,130,12,
+L70,equipe_nova,29,reg_logistica,1029,130,12,{'m__C': 0.1}
+L70,equipe_nova,29,mlp,1029,130,12,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,29,gradient_boosting,1029,130,12,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,29,mlp_curva,1029,130,12,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,30,burndown_ideal,1061,98,12,
+L70,equipe_nova,30,burndown_calibrado,1061,98,12,k=0.3: w=6.3193; b=-0.9326 | k=0.5: w=7.1142; b=-0.0164 | k=0.7: w=8.1885; b=1.0445
+L70,equipe_nova,30,monte_carlo,1061,98,12,
+L70,equipe_nova,30,reg_logistica,1061,98,12,{'m__C': 0.01}
+L70,equipe_nova,30,mlp,1061,98,12,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,30,gradient_boosting,1061,98,12,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,30,mlp_curva,1061,98,12,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L70,equipe_nova,31,burndown_ideal,1147,12,1,
+L70,equipe_nova,31,burndown_calibrado,1147,12,1,k=0.3: w=6.4246; b=-0.9640 | k=0.5: w=7.2664; b=-0.0128 | k=0.7: w=8.4906; b=1.1143
+L70,equipe_nova,31,monte_carlo,1147,12,1,
+L70,equipe_nova,31,reg_logistica,1147,12,1,{'m__C': 0.01}
+L70,equipe_nova,31,mlp,1147,12,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,31,gradient_boosting,1147,12,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,31,mlp_curva,1147,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L70,equipe_nova,32,burndown_ideal,1104,55,20,
+L70,equipe_nova,32,burndown_calibrado,1104,55,20,k=0.3: w=6.1226; b=-1.0941 | k=0.5: w=7.1016; b=-0.1491 | k=0.7: w=8.3654; b=0.9742
+L70,equipe_nova,32,monte_carlo,1104,55,20,
+L70,equipe_nova,32,reg_logistica,1104,55,20,{'m__C': 0.1}
+L70,equipe_nova,32,mlp,1104,55,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L70,equipe_nova,32,gradient_boosting,1104,55,20,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L70,equipe_nova,32,mlp_curva,1104,55,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,0,burndown_ideal,1152,7,3,
+L60,equipe_nova,0,burndown_calibrado,1152,7,3,k=0.3: w=6.1965; b=-0.3234 | k=0.5: w=7.7901; b=0.8869 | k=0.7: w=9.2101; b=2.2819
+L60,equipe_nova,0,monte_carlo,1152,7,3,
+L60,equipe_nova,0,reg_logistica,1152,7,3,{'m__C': 0.1}
+L60,equipe_nova,0,mlp,1152,7,3,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,0,gradient_boosting,1152,7,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,0,mlp_curva,1152,7,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,1,burndown_ideal,1127,32,8,
+L60,equipe_nova,1,burndown_calibrado,1127,32,8,k=0.3: w=6.1401; b=-0.3443 | k=0.5: w=7.6940; b=0.8463 | k=0.7: w=9.0926; b=2.2215
+L60,equipe_nova,1,monte_carlo,1127,32,8,
+L60,equipe_nova,1,reg_logistica,1127,32,8,{'m__C': 0.1}
+L60,equipe_nova,1,mlp,1127,32,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,1,gradient_boosting,1127,32,8,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,1,mlp_curva,1127,32,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,2,burndown_ideal,1149,10,1,
+L60,equipe_nova,2,burndown_calibrado,1149,10,1,k=0.3: w=6.2606; b=-0.3111 | k=0.5: w=7.9028; b=0.9136 | k=0.7: w=9.1335; b=2.2505
+L60,equipe_nova,2,monte_carlo,1149,10,1,
+L60,equipe_nova,2,reg_logistica,1149,10,1,{'m__C': 0.1}
+L60,equipe_nova,2,mlp,1149,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,2,gradient_boosting,1149,10,1,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,2,mlp_curva,1149,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,3,burndown_ideal,1142,17,0,
+L60,equipe_nova,3,burndown_calibrado,1142,17,0,k=0.3: w=6.2411; b=-0.2995 | k=0.5: w=7.8381; b=0.9115 | k=0.7: w=9.1169; b=2.2480
+L60,equipe_nova,3,monte_carlo,1142,17,0,
+L60,equipe_nova,3,reg_logistica,1142,17,0,{'m__C': 1.0}
+L60,equipe_nova,3,mlp,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,3,gradient_boosting,1142,17,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,3,mlp_curva,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,4,burndown_ideal,1155,4,2,
+L60,equipe_nova,4,burndown_calibrado,1155,4,2,k=0.3: w=6.2415; b=-0.3253 | k=0.5: w=7.9095; b=0.9035 | k=0.7: w=9.1761; b=2.2487
+L60,equipe_nova,4,monte_carlo,1155,4,2,
+L60,equipe_nova,4,reg_logistica,1155,4,2,{'m__C': 0.1}
+L60,equipe_nova,4,mlp,1155,4,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,4,gradient_boosting,1155,4,2,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,4,mlp_curva,1155,4,2,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,5,burndown_ideal,1153,6,0,
+L60,equipe_nova,5,burndown_calibrado,1153,6,0,k=0.3: w=6.2301; b=-0.3124 | k=0.5: w=7.8464; b=0.9046 | k=0.7: w=9.1553; b=2.2589
+L60,equipe_nova,5,monte_carlo,1153,6,0,
+L60,equipe_nova,5,reg_logistica,1153,6,0,{'m__C': 0.1}
+L60,equipe_nova,5,mlp,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,5,gradient_boosting,1153,6,0,"{'m__learning_rate': 0.1, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,5,mlp_curva,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,6,burndown_ideal,1151,8,0,
+L60,equipe_nova,6,burndown_calibrado,1151,8,0,k=0.3: w=6.2117; b=-0.3141 | k=0.5: w=7.8290; b=0.8995 | k=0.7: w=9.1259; b=2.2430
+L60,equipe_nova,6,monte_carlo,1151,8,0,
+L60,equipe_nova,6,reg_logistica,1151,8,0,{'m__C': 0.1}
+L60,equipe_nova,6,mlp,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,6,gradient_boosting,1151,8,0,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,6,mlp_curva,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,7,burndown_ideal,1117,42,2,
+L60,equipe_nova,7,burndown_calibrado,1117,42,2,k=0.3: w=6.3362; b=-0.2665 | k=0.5: w=8.0138; b=0.9802 | k=0.7: w=9.4033; b=2.3786
+L60,equipe_nova,7,monte_carlo,1117,42,2,
+L60,equipe_nova,7,reg_logistica,1117,42,2,{'m__C': 0.1}
+L60,equipe_nova,7,mlp,1117,42,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,7,gradient_boosting,1117,42,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,7,mlp_curva,1117,42,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,8,burndown_ideal,1152,7,4,
+L60,equipe_nova,8,burndown_calibrado,1152,7,4,k=0.3: w=6.1511; b=-0.3409 | k=0.5: w=7.7882; b=0.8795 | k=0.7: w=9.0789; b=2.2209
+L60,equipe_nova,8,monte_carlo,1152,7,4,
+L60,equipe_nova,8,reg_logistica,1152,7,4,{'m__C': 0.1}
+L60,equipe_nova,8,mlp,1152,7,4,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,8,gradient_boosting,1152,7,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,8,mlp_curva,1152,7,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,9,burndown_ideal,1151,8,2,
+L60,equipe_nova,9,burndown_calibrado,1151,8,2,k=0.3: w=6.2340; b=-0.3169 | k=0.5: w=7.8223; b=0.8941 | k=0.7: w=9.0988; b=2.2316
+L60,equipe_nova,9,monte_carlo,1151,8,2,
+L60,equipe_nova,9,reg_logistica,1151,8,2,{'m__C': 0.1}
+L60,equipe_nova,9,mlp,1151,8,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,9,gradient_boosting,1151,8,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,9,mlp_curva,1151,8,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,10,burndown_ideal,1158,1,0,
+L60,equipe_nova,10,burndown_calibrado,1158,1,0,k=0.3: w=6.2439; b=-0.3149 | k=0.5: w=7.8586; b=0.9038 | k=0.7: w=9.1467; b=2.2489
+L60,equipe_nova,10,monte_carlo,1158,1,0,
+L60,equipe_nova,10,reg_logistica,1158,1,0,{'m__C': 0.1}
+L60,equipe_nova,10,mlp,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,10,gradient_boosting,1158,1,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,10,mlp_curva,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,11,burndown_ideal,1156,3,1,
+L60,equipe_nova,11,burndown_calibrado,1156,3,1,k=0.3: w=6.3324; b=-0.3043 | k=0.5: w=7.9111; b=0.9227 | k=0.7: w=9.1702; b=2.2626
+L60,equipe_nova,11,monte_carlo,1156,3,1,
+L60,equipe_nova,11,reg_logistica,1156,3,1,{'m__C': 0.1}
+L60,equipe_nova,11,mlp,1156,3,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,11,gradient_boosting,1156,3,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,11,mlp_curva,1156,3,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,12,burndown_ideal,922,237,13,
+L60,equipe_nova,12,burndown_calibrado,922,237,13,k=0.3: w=5.8919; b=-0.1777 | k=0.5: w=7.4600; b=0.9611 | k=0.7: w=8.6903; b=2.2170
+L60,equipe_nova,12,monte_carlo,922,237,13,
+L60,equipe_nova,12,reg_logistica,922,237,13,{'m__C': 10.0}
+L60,equipe_nova,12,mlp,922,237,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,12,gradient_boosting,922,237,13,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,12,mlp_curva,922,237,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,13,burndown_ideal,1154,5,0,
+L60,equipe_nova,13,burndown_calibrado,1154,5,0,k=0.3: w=6.2125; b=-0.3182 | k=0.5: w=7.8407; b=0.8993 | k=0.7: w=9.1381; b=2.2463
+L60,equipe_nova,13,monte_carlo,1154,5,0,
+L60,equipe_nova,13,reg_logistica,1154,5,0,{'m__C': 0.1}
+L60,equipe_nova,13,mlp,1154,5,0,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,13,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,13,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,14,burndown_ideal,1156,3,2,
+L60,equipe_nova,14,burndown_calibrado,1156,3,2,k=0.3: w=6.2301; b=-0.3238 | k=0.5: w=7.8299; b=0.8934 | k=0.7: w=9.1439; b=2.2475
+L60,equipe_nova,14,monte_carlo,1156,3,2,
+L60,equipe_nova,14,reg_logistica,1156,3,2,{'m__C': 0.1}
+L60,equipe_nova,14,mlp,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,14,gradient_boosting,1156,3,2,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+L60,equipe_nova,14,mlp_curva,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,15,burndown_ideal,1128,31,13,
+L60,equipe_nova,15,burndown_calibrado,1128,31,13,k=0.3: w=6.3933; b=-0.3482 | k=0.5: w=8.0061; b=0.8890 | k=0.7: w=9.4858; b=2.2962
+L60,equipe_nova,15,monte_carlo,1128,31,13,
+L60,equipe_nova,15,reg_logistica,1128,31,13,{'m__C': 10.0}
+L60,equipe_nova,15,mlp,1128,31,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,15,gradient_boosting,1128,31,13,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,15,mlp_curva,1128,31,13,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,16,burndown_ideal,1133,26,4,
+L60,equipe_nova,16,burndown_calibrado,1133,26,4,k=0.3: w=6.2985; b=-0.3100 | k=0.5: w=7.9203; b=0.9113 | k=0.7: w=9.2254; b=2.2640
+L60,equipe_nova,16,monte_carlo,1133,26,4,
+L60,equipe_nova,16,reg_logistica,1133,26,4,{'m__C': 1.0}
+L60,equipe_nova,16,mlp,1133,26,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,16,gradient_boosting,1133,26,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,16,mlp_curva,1133,26,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,17,burndown_ideal,1158,1,1,
+L60,equipe_nova,17,burndown_calibrado,1158,1,1,k=0.3: w=6.2508; b=-0.3212 | k=0.5: w=7.8348; b=0.8932 | k=0.7: w=9.1360; b=2.2428
+L60,equipe_nova,17,monte_carlo,1158,1,1,
+L60,equipe_nova,17,reg_logistica,1158,1,1,{'m__C': 10.0}
+L60,equipe_nova,17,mlp,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,17,gradient_boosting,1158,1,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,17,mlp_curva,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,18,burndown_ideal,1154,5,0,
+L60,equipe_nova,18,burndown_calibrado,1154,5,0,k=0.3: w=6.2165; b=-0.3171 | k=0.5: w=7.8409; b=0.8999 | k=0.7: w=9.1375; b=2.2482
+L60,equipe_nova,18,monte_carlo,1154,5,0,
+L60,equipe_nova,18,reg_logistica,1154,5,0,{'m__C': 10.0}
+L60,equipe_nova,18,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,18,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,18,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,19,burndown_ideal,1121,38,5,
+L60,equipe_nova,19,burndown_calibrado,1121,38,5,k=0.3: w=6.2311; b=-0.3133 | k=0.5: w=7.8678; b=0.8996 | k=0.7: w=9.2054; b=2.2553
+L60,equipe_nova,19,monte_carlo,1121,38,5,
+L60,equipe_nova,19,reg_logistica,1121,38,5,{'m__C': 1.0}
+L60,equipe_nova,19,mlp,1121,38,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,19,gradient_boosting,1121,38,5,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,19,mlp_curva,1121,38,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,20,burndown_ideal,1154,5,3,
+L60,equipe_nova,20,burndown_calibrado,1154,5,3,k=0.3: w=6.3439; b=-0.3120 | k=0.5: w=7.9945; b=0.9238 | k=0.7: w=9.2488; b=2.2792
+L60,equipe_nova,20,monte_carlo,1154,5,3,
+L60,equipe_nova,20,reg_logistica,1154,5,3,{'m__C': 1.0}
+L60,equipe_nova,20,mlp,1154,5,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,20,gradient_boosting,1154,5,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,20,mlp_curva,1154,5,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,21,burndown_ideal,1157,2,1,
+L60,equipe_nova,21,burndown_calibrado,1157,2,1,k=0.3: w=6.2524; b=-0.3200 | k=0.5: w=7.8730; b=0.9000 | k=0.7: w=9.2074; b=2.2627
+L60,equipe_nova,21,monte_carlo,1157,2,1,
+L60,equipe_nova,21,reg_logistica,1157,2,1,{'m__C': 1.0}
+L60,equipe_nova,21,mlp,1157,2,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,21,gradient_boosting,1157,2,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,21,mlp_curva,1157,2,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,22,burndown_ideal,1119,40,5,
+L60,equipe_nova,22,burndown_calibrado,1119,40,5,k=0.3: w=6.0886; b=-0.3293 | k=0.5: w=7.7899; b=0.8825 | k=0.7: w=9.2028; b=2.2577
+L60,equipe_nova,22,monte_carlo,1119,40,5,
+L60,equipe_nova,22,reg_logistica,1119,40,5,{'m__C': 10.0}
+L60,equipe_nova,22,mlp,1119,40,5,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,22,gradient_boosting,1119,40,5,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,22,mlp_curva,1119,40,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,23,burndown_ideal,1065,94,10,
+L60,equipe_nova,23,burndown_calibrado,1065,94,10,k=0.3: w=6.5118; b=-0.2246 | k=0.5: w=7.8681; b=0.9685 | k=0.7: w=9.0730; b=2.2991
+L60,equipe_nova,23,monte_carlo,1065,94,10,
+L60,equipe_nova,23,reg_logistica,1065,94,10,{'m__C': 10.0}
+L60,equipe_nova,23,mlp,1065,94,10,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,23,gradient_boosting,1065,94,10,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,23,mlp_curva,1065,94,10,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,24,burndown_ideal,1035,124,63,
+L60,equipe_nova,24,burndown_calibrado,1035,124,63,k=0.3: w=6.3216; b=-0.5327 | k=0.5: w=8.1910; b=0.7661 | k=0.7: w=9.0485; b=2.0206
+L60,equipe_nova,24,monte_carlo,1035,124,63,
+L60,equipe_nova,24,reg_logistica,1035,124,63,{'m__C': 0.1}
+L60,equipe_nova,24,mlp,1035,124,63,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,24,gradient_boosting,1035,124,63,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,24,mlp_curva,1035,124,63,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,25,burndown_ideal,1156,3,0,
+L60,equipe_nova,25,burndown_calibrado,1156,3,0,k=0.3: w=6.2242; b=-0.3174 | k=0.5: w=7.8473; b=0.9006 | k=0.7: w=9.1422; b=2.2471
+L60,equipe_nova,25,monte_carlo,1156,3,0,
+L60,equipe_nova,25,reg_logistica,1156,3,0,{'m__C': 10.0}
+L60,equipe_nova,25,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,25,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,25,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,26,burndown_ideal,1122,37,25,
+L60,equipe_nova,26,burndown_calibrado,1122,37,25,k=0.3: w=5.9076; b=-0.4059 | k=0.5: w=7.7306; b=0.8481 | k=0.7: w=9.0750; b=2.2165
+L60,equipe_nova,26,monte_carlo,1122,37,25,
+L60,equipe_nova,26,reg_logistica,1122,37,25,{'m__C': 0.1}
+L60,equipe_nova,26,mlp,1122,37,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,26,gradient_boosting,1122,37,25,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,26,mlp_curva,1122,37,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,27,burndown_ideal,1140,19,5,
+L60,equipe_nova,27,burndown_calibrado,1140,19,5,k=0.3: w=6.2234; b=-0.3253 | k=0.5: w=7.7430; b=0.8703 | k=0.7: w=9.0589; b=2.2213
+L60,equipe_nova,27,monte_carlo,1140,19,5,
+L60,equipe_nova,27,reg_logistica,1140,19,5,{'m__C': 0.1}
+L60,equipe_nova,27,mlp,1140,19,5,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,27,gradient_boosting,1140,19,5,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,27,mlp_curva,1140,19,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,28,burndown_ideal,1110,49,15,
+L60,equipe_nova,28,burndown_calibrado,1110,49,15,k=0.3: w=6.5043; b=-0.3116 | k=0.5: w=7.9905; b=0.9110 | k=0.7: w=9.2942; b=2.2783
+L60,equipe_nova,28,monte_carlo,1110,49,15,
+L60,equipe_nova,28,reg_logistica,1110,49,15,{'m__C': 0.1}
+L60,equipe_nova,28,mlp,1110,49,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,28,gradient_boosting,1110,49,15,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,28,mlp_curva,1110,49,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+L60,equipe_nova,29,burndown_ideal,1029,130,19,
+L60,equipe_nova,29,burndown_calibrado,1029,130,19,k=0.3: w=6.0627; b=-0.2961 | k=0.5: w=7.5079; b=0.8574 | k=0.7: w=8.8132; b=2.1432
+L60,equipe_nova,29,monte_carlo,1029,130,19,
+L60,equipe_nova,29,reg_logistica,1029,130,19,{'m__C': 10.0}
+L60,equipe_nova,29,mlp,1029,130,19,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,29,gradient_boosting,1029,130,19,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,29,mlp_curva,1029,130,19,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,30,burndown_ideal,1061,98,14,
+L60,equipe_nova,30,burndown_calibrado,1061,98,14,k=0.3: w=6.4086; b=-0.2113 | k=0.5: w=8.0908; b=1.0523 | k=0.7: w=9.1916; b=2.3568
+L60,equipe_nova,30,monte_carlo,1061,98,14,
+L60,equipe_nova,30,reg_logistica,1061,98,14,{'m__C': 10.0}
+L60,equipe_nova,30,mlp,1061,98,14,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,30,gradient_boosting,1061,98,14,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,30,mlp_curva,1061,98,14,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,31,burndown_ideal,1147,12,2,
+L60,equipe_nova,31,burndown_calibrado,1147,12,2,k=0.3: w=6.2412; b=-0.3104 | k=0.5: w=7.8940; b=0.9219 | k=0.7: w=9.1209; b=2.2515
+L60,equipe_nova,31,monte_carlo,1147,12,2,
+L60,equipe_nova,31,reg_logistica,1147,12,2,{'m__C': 1.0}
+L60,equipe_nova,31,mlp,1147,12,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,31,gradient_boosting,1147,12,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,31,mlp_curva,1147,12,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+L60,equipe_nova,32,burndown_ideal,1104,55,28,
+L60,equipe_nova,32,burndown_calibrado,1104,55,28,k=0.3: w=6.1075; b=-0.4158 | k=0.5: w=7.9433; b=0.8438 | k=0.7: w=9.4032; b=2.2587
+L60,equipe_nova,32,monte_carlo,1104,55,28,
+L60,equipe_nova,32,reg_logistica,1104,55,28,{'m__C': 0.1}
+L60,equipe_nova,32,mlp,1104,55,28,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+L60,equipe_nova,32,gradient_boosting,1104,55,28,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+L60,equipe_nova,32,mlp_curva,1104,55,28,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,0,burndown_ideal,2011,16,2,
+itens,equipe_nova,0,burndown_calibrado,2011,16,2,k=0.3: w=7.3329; b=-1.6172 | k=0.5: w=8.2830; b=-0.7585 | k=0.7: w=9.3992; b=0.2682
+itens,equipe_nova,0,monte_carlo,2011,16,2,
+itens,equipe_nova,0,reg_logistica,2011,16,2,{'m__C': 1.0}
+itens,equipe_nova,0,mlp,2011,16,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,0,gradient_boosting,2011,16,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,0,mlp_curva,2011,16,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,1,burndown_ideal,1978,49,6,
+itens,equipe_nova,1,burndown_calibrado,1978,49,6,k=0.3: w=7.1967; b=-1.6586 | k=0.5: w=8.1785; b=-0.8134 | k=0.7: w=9.3676; b=0.2194
+itens,equipe_nova,1,monte_carlo,1978,49,6,
+itens,equipe_nova,1,reg_logistica,1978,49,6,{'m__C': 1.0}
+itens,equipe_nova,1,mlp,1978,49,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,1,gradient_boosting,1978,49,6,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,1,mlp_curva,1978,49,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,2,burndown_ideal,2020,7,0,
+itens,equipe_nova,2,burndown_calibrado,2020,7,0,k=0.3: w=7.1526; b=-1.6404 | k=0.5: w=8.1809; b=-0.7841 | k=0.7: w=9.3232; b=0.2388
+itens,equipe_nova,2,monte_carlo,2020,7,0,
+itens,equipe_nova,2,reg_logistica,2020,7,0,{'m__C': 10.0}
+itens,equipe_nova,2,mlp,2020,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,2,gradient_boosting,2020,7,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,2,mlp_curva,2020,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,3,burndown_ideal,1998,29,2,
+itens,equipe_nova,3,burndown_calibrado,1998,29,2,k=0.3: w=7.1165; b=-1.6460 | k=0.5: w=8.1688; b=-0.7972 | k=0.7: w=9.3788; b=0.2309
+itens,equipe_nova,3,monte_carlo,1998,29,2,
+itens,equipe_nova,3,reg_logistica,1998,29,2,{'m__C': 10.0}
+itens,equipe_nova,3,mlp,1998,29,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,3,gradient_boosting,1998,29,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,3,mlp_curva,1998,29,2,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,4,burndown_ideal,2002,25,0,
+itens,equipe_nova,4,burndown_calibrado,2002,25,0,k=0.3: w=7.1243; b=-1.6371 | k=0.5: w=8.1476; b=-0.7882 | k=0.7: w=9.3106; b=0.2346
+itens,equipe_nova,4,monte_carlo,2002,25,0,
+itens,equipe_nova,4,reg_logistica,2002,25,0,{'m__C': 1.0}
+itens,equipe_nova,4,mlp,2002,25,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,4,gradient_boosting,2002,25,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,4,mlp_curva,2002,25,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,5,burndown_ideal,2022,5,1,
+itens,equipe_nova,5,burndown_calibrado,2022,5,1,k=0.3: w=7.1271; b=-1.6499 | k=0.5: w=8.1709; b=-0.7972 | k=0.7: w=9.3149; b=0.2262
+itens,equipe_nova,5,monte_carlo,2022,5,1,
+itens,equipe_nova,5,reg_logistica,2022,5,1,{'m__C': 10.0}
+itens,equipe_nova,5,mlp,2022,5,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,5,gradient_boosting,2022,5,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,5,mlp_curva,2022,5,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,6,burndown_ideal,1950,77,1,
+itens,equipe_nova,6,burndown_calibrado,1950,77,1,k=0.3: w=7.0857; b=-1.6161 | k=0.5: w=8.1636; b=-0.7537 | k=0.7: w=9.2187; b=0.2547
+itens,equipe_nova,6,monte_carlo,1950,77,1,
+itens,equipe_nova,6,reg_logistica,1950,77,1,{'m__C': 1.0}
+itens,equipe_nova,6,mlp,1950,77,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,6,gradient_boosting,1950,77,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,6,mlp_curva,1950,77,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,7,burndown_ideal,1967,60,3,
+itens,equipe_nova,7,burndown_calibrado,1967,60,3,k=0.3: w=7.1419; b=-1.6265 | k=0.5: w=8.0857; b=-0.7878 | k=0.7: w=9.2603; b=0.2380
+itens,equipe_nova,7,monte_carlo,1967,60,3,
+itens,equipe_nova,7,reg_logistica,1967,60,3,{'m__C': 0.1}
+itens,equipe_nova,7,mlp,1967,60,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,7,gradient_boosting,1967,60,3,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,7,mlp_curva,1967,60,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,8,burndown_ideal,1892,135,2,
+itens,equipe_nova,8,burndown_calibrado,1892,135,2,k=0.3: w=7.2176; b=-1.5860 | k=0.5: w=8.2502; b=-0.7127 | k=0.7: w=9.3135; b=0.2958
+itens,equipe_nova,8,monte_carlo,1892,135,2,
+itens,equipe_nova,8,reg_logistica,1892,135,2,{'m__C': 1.0}
+itens,equipe_nova,8,mlp,1892,135,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,8,gradient_boosting,1892,135,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,8,mlp_curva,1892,135,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,9,burndown_ideal,2007,20,6,
+itens,equipe_nova,9,burndown_calibrado,2007,20,6,k=0.3: w=7.2408; b=-1.6636 | k=0.5: w=8.2047; b=-0.7913 | k=0.7: w=9.3571; b=0.2330
+itens,equipe_nova,9,monte_carlo,2007,20,6,
+itens,equipe_nova,9,reg_logistica,2007,20,6,{'m__C': 0.1}
+itens,equipe_nova,9,mlp,2007,20,6,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,9,gradient_boosting,2007,20,6,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,9,mlp_curva,2007,20,6,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,10,burndown_ideal,1997,30,3,
+itens,equipe_nova,10,burndown_calibrado,1997,30,3,k=0.3: w=7.1941; b=-1.6464 | k=0.5: w=8.2207; b=-0.7884 | k=0.7: w=9.2546; b=0.2241
+itens,equipe_nova,10,monte_carlo,1997,30,3,
+itens,equipe_nova,10,reg_logistica,1997,30,3,{'m__C': 1.0}
+itens,equipe_nova,10,mlp,1997,30,3,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,10,gradient_boosting,1997,30,3,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,10,mlp_curva,1997,30,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,11,burndown_ideal,2024,3,0,
+itens,equipe_nova,11,burndown_calibrado,2024,3,0,k=0.3: w=7.1482; b=-1.6429 | k=0.5: w=8.1678; b=-0.7896 | k=0.7: w=9.3251; b=0.2347
+itens,equipe_nova,11,monte_carlo,2024,3,0,
+itens,equipe_nova,11,reg_logistica,2024,3,0,{'m__C': 1.0}
+itens,equipe_nova,11,mlp,2024,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,11,gradient_boosting,2024,3,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,11,mlp_curva,2024,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,12,burndown_ideal,2009,18,1,
+itens,equipe_nova,12,burndown_calibrado,2009,18,1,k=0.3: w=7.1545; b=-1.6456 | k=0.5: w=8.1586; b=-0.7861 | k=0.7: w=9.3036; b=0.2325
+itens,equipe_nova,12,monte_carlo,2009,18,1,
+itens,equipe_nova,12,reg_logistica,2009,18,1,{'m__C': 0.1}
+itens,equipe_nova,12,mlp,2009,18,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,12,gradient_boosting,2009,18,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,12,mlp_curva,2009,18,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,13,burndown_ideal,1750,277,4,
+itens,equipe_nova,13,burndown_calibrado,1750,277,4,k=0.3: w=6.8571; b=-1.5752 | k=0.5: w=7.9597; b=-0.7672 | k=0.7: w=9.2640; b=0.2433
+itens,equipe_nova,13,monte_carlo,1750,277,4,
+itens,equipe_nova,13,reg_logistica,1750,277,4,{'m__C': 1.0}
+itens,equipe_nova,13,mlp,1750,277,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,13,gradient_boosting,1750,277,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,13,mlp_curva,1750,277,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,14,burndown_ideal,2024,3,1,
+itens,equipe_nova,14,burndown_calibrado,2024,3,1,k=0.3: w=7.1418; b=-1.6449 | k=0.5: w=8.1729; b=-0.7879 | k=0.7: w=9.3180; b=0.2340
+itens,equipe_nova,14,monte_carlo,2024,3,1,
+itens,equipe_nova,14,reg_logistica,2024,3,1,{'m__C': 10.0}
+itens,equipe_nova,14,mlp,2024,3,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,14,gradient_boosting,2024,3,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,14,mlp_curva,2024,3,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,15,burndown_ideal,1983,44,4,
+itens,equipe_nova,15,burndown_calibrado,1983,44,4,k=0.3: w=7.1031; b=-1.6514 | k=0.5: w=8.1905; b=-0.7938 | k=0.7: w=9.2511; b=0.2219
+itens,equipe_nova,15,monte_carlo,1983,44,4,
+itens,equipe_nova,15,reg_logistica,1983,44,4,{'m__C': 10.0}
+itens,equipe_nova,15,mlp,1983,44,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,15,gradient_boosting,1983,44,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,15,mlp_curva,1983,44,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,16,burndown_ideal,2020,7,3,
+itens,equipe_nova,16,burndown_calibrado,2020,7,3,k=0.3: w=7.1066; b=-1.6560 | k=0.5: w=8.1178; b=-0.7998 | k=0.7: w=9.2783; b=0.2237
+itens,equipe_nova,16,monte_carlo,2020,7,3,
+itens,equipe_nova,16,reg_logistica,2020,7,3,{'m__C': 10.0}
+itens,equipe_nova,16,mlp,2020,7,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,16,gradient_boosting,2020,7,3,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,16,mlp_curva,2020,7,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,17,burndown_ideal,1956,71,9,
+itens,equipe_nova,17,burndown_calibrado,1956,71,9,k=0.3: w=7.4024; b=-1.6778 | k=0.5: w=8.4554; b=-0.7966 | k=0.7: w=9.8805; b=0.2724
+itens,equipe_nova,17,monte_carlo,1956,71,9,
+itens,equipe_nova,17,reg_logistica,1956,71,9,{'m__C': 1.0}
+itens,equipe_nova,17,mlp,1956,71,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,17,gradient_boosting,1956,71,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,17,mlp_curva,1956,71,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,18,burndown_ideal,1970,57,4,
+itens,equipe_nova,18,burndown_calibrado,1970,57,4,k=0.3: w=7.1929; b=-1.6521 | k=0.5: w=8.2408; b=-0.7972 | k=0.7: w=9.5623; b=0.2450
+itens,equipe_nova,18,monte_carlo,1970,57,4,
+itens,equipe_nova,18,reg_logistica,1970,57,4,{'m__C': 1.0}
+itens,equipe_nova,18,mlp,1970,57,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,18,gradient_boosting,1970,57,4,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,18,mlp_curva,1970,57,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,19,burndown_ideal,2005,22,4,
+itens,equipe_nova,19,burndown_calibrado,2005,22,4,k=0.3: w=7.2842; b=-1.6405 | k=0.5: w=8.2718; b=-0.7834 | k=0.7: w=9.5600; b=0.2695
+itens,equipe_nova,19,monte_carlo,2005,22,4,
+itens,equipe_nova,19,reg_logistica,2005,22,4,{'m__C': 1.0}
+itens,equipe_nova,19,mlp,2005,22,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,19,gradient_boosting,2005,22,4,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,19,mlp_curva,2005,22,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,20,burndown_ideal,2021,6,0,
+itens,equipe_nova,20,burndown_calibrado,2021,6,0,k=0.3: w=7.1448; b=-1.6428 | k=0.5: w=8.1666; b=-0.7897 | k=0.7: w=9.3222; b=0.2347
+itens,equipe_nova,20,monte_carlo,2021,6,0,
+itens,equipe_nova,20,reg_logistica,2021,6,0,{'m__C': 0.1}
+itens,equipe_nova,20,mlp,2021,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,20,gradient_boosting,2021,6,0,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,20,mlp_curva,2021,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,21,burndown_ideal,1988,39,1,
+itens,equipe_nova,21,burndown_calibrado,1988,39,1,k=0.3: w=7.1579; b=-1.6397 | k=0.5: w=8.2447; b=-0.7815 | k=0.7: w=9.3758; b=0.2421
+itens,equipe_nova,21,monte_carlo,1988,39,1,
+itens,equipe_nova,21,reg_logistica,1988,39,1,{'m__C': 0.1}
+itens,equipe_nova,21,mlp,1988,39,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,21,gradient_boosting,1988,39,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,21,mlp_curva,1988,39,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,22,burndown_ideal,1994,33,16,
+itens,equipe_nova,22,burndown_calibrado,1994,33,16,k=0.3: w=7.2175; b=-1.6944 | k=0.5: w=8.1989; b=-0.8407 | k=0.7: w=9.2043; b=0.1979
+itens,equipe_nova,22,monte_carlo,1994,33,16,
+itens,equipe_nova,22,reg_logistica,1994,33,16,{'m__C': 0.1}
+itens,equipe_nova,22,mlp,1994,33,16,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,22,gradient_boosting,1994,33,16,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,22,mlp_curva,1994,33,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,23,burndown_ideal,1993,34,15,
+itens,equipe_nova,23,burndown_calibrado,1993,34,15,k=0.3: w=7.0895; b=-1.6786 | k=0.5: w=7.9364; b=-0.8493 | k=0.7: w=9.2131; b=0.2170
+itens,equipe_nova,23,monte_carlo,1993,34,15,
+itens,equipe_nova,23,reg_logistica,1993,34,15,{'m__C': 0.1}
+itens,equipe_nova,23,mlp,1993,34,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,23,gradient_boosting,1993,34,15,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,23,mlp_curva,1993,34,15,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,24,burndown_ideal,1960,67,4,
+itens,equipe_nova,24,burndown_calibrado,1960,67,4,k=0.3: w=6.9874; b=-1.6433 | k=0.5: w=8.1189; b=-0.7930 | k=0.7: w=9.3038; b=0.2296
+itens,equipe_nova,24,monte_carlo,1960,67,4,
+itens,equipe_nova,24,reg_logistica,1960,67,4,{'m__C': 0.1}
+itens,equipe_nova,24,mlp,1960,67,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,24,gradient_boosting,1960,67,4,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,24,mlp_curva,1960,67,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,25,burndown_ideal,1892,135,4,
+itens,equipe_nova,25,burndown_calibrado,1892,135,4,k=0.3: w=7.2364; b=-1.6044 | k=0.5: w=8.1431; b=-0.7639 | k=0.7: w=9.4115; b=0.2652
+itens,equipe_nova,25,monte_carlo,1892,135,4,
+itens,equipe_nova,25,reg_logistica,1892,135,4,{'m__C': 10.0}
+itens,equipe_nova,25,mlp,1892,135,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,25,gradient_boosting,1892,135,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,25,mlp_curva,1892,135,4,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,26,burndown_ideal,1868,159,30,
+itens,equipe_nova,26,burndown_calibrado,1868,159,30,k=0.3: w=7.2692; b=-1.7200 | k=0.5: w=8.4810; b=-0.8221 | k=0.7: w=9.4507; b=0.2252
+itens,equipe_nova,26,monte_carlo,1868,159,30,
+itens,equipe_nova,26,reg_logistica,1868,159,30,{'m__C': 0.1}
+itens,equipe_nova,26,mlp,1868,159,30,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,26,gradient_boosting,1868,159,30,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,26,mlp_curva,1868,159,30,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,27,burndown_ideal,1999,28,1,
+itens,equipe_nova,27,burndown_calibrado,1999,28,1,k=0.3: w=7.0862; b=-1.6393 | k=0.5: w=8.1153; b=-0.7942 | k=0.7: w=9.2766; b=0.2277
+itens,equipe_nova,27,monte_carlo,1999,28,1,
+itens,equipe_nova,27,reg_logistica,1999,28,1,{'m__C': 1.0}
+itens,equipe_nova,27,mlp,1999,28,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,27,gradient_boosting,1999,28,1,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,27,mlp_curva,1999,28,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,28,burndown_ideal,1967,60,38,
+itens,equipe_nova,28,burndown_calibrado,1967,60,38,k=0.3: w=6.7989; b=-1.7724 | k=0.5: w=7.8554; b=-0.9194 | k=0.7: w=9.0209; b=0.0995
+itens,equipe_nova,28,monte_carlo,1967,60,38,
+itens,equipe_nova,28,reg_logistica,1967,60,38,{'m__C': 1.0}
+itens,equipe_nova,28,mlp,1967,60,38,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,28,gradient_boosting,1967,60,38,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,28,mlp_curva,1967,60,38,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,29,burndown_ideal,2005,22,0,
+itens,equipe_nova,29,burndown_calibrado,2005,22,0,k=0.3: w=7.1243; b=-1.6328 | k=0.5: w=8.1501; b=-0.7771 | k=0.7: w=9.2998; b=0.2476
+itens,equipe_nova,29,monte_carlo,2005,22,0,
+itens,equipe_nova,29,reg_logistica,2005,22,0,{'m__C': 1.0}
+itens,equipe_nova,29,mlp,2005,22,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,29,gradient_boosting,2005,22,0,"{'m__learning_rate': 0.05, 'm__max_depth': 3, 'm__max_iter': 100}"
+itens,equipe_nova,29,mlp_curva,2005,22,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,30,burndown_ideal,1938,89,9,
+itens,equipe_nova,30,burndown_calibrado,1938,89,9,k=0.3: w=7.2744; b=-1.6554 | k=0.5: w=8.2600; b=-0.7839 | k=0.7: w=9.3455; b=0.2435
+itens,equipe_nova,30,monte_carlo,1938,89,9,
+itens,equipe_nova,30,reg_logistica,1938,89,9,{'m__C': 1.0}
+itens,equipe_nova,30,mlp,1938,89,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens,equipe_nova,30,gradient_boosting,1938,89,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,30,mlp_curva,1938,89,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,31,burndown_ideal,1836,191,6,
+itens,equipe_nova,31,burndown_calibrado,1836,191,6,k=0.3: w=7.0529; b=-1.5800 | k=0.5: w=7.9750; b=-0.7467 | k=0.7: w=9.0735; b=0.2358
+itens,equipe_nova,31,monte_carlo,1836,191,6,
+itens,equipe_nova,31,reg_logistica,1836,191,6,{'m__C': 0.1}
+itens,equipe_nova,31,mlp,1836,191,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,31,gradient_boosting,1836,191,6,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,31,mlp_curva,1836,191,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,32,burndown_ideal,1908,119,6,
+itens,equipe_nova,32,burndown_calibrado,1908,119,6,k=0.3: w=7.0150; b=-1.5943 | k=0.5: w=8.0149; b=-0.7632 | k=0.7: w=9.1274; b=0.2370
+itens,equipe_nova,32,monte_carlo,1908,119,6,
+itens,equipe_nova,32,reg_logistica,1908,119,6,{'m__C': 10.0}
+itens,equipe_nova,32,mlp,1908,119,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,32,gradient_boosting,1908,119,6,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,32,mlp_curva,1908,119,6,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,33,burndown_ideal,1992,35,2,
+itens,equipe_nova,33,burndown_calibrado,1992,35,2,k=0.3: w=7.1937; b=-1.6192 | k=0.5: w=8.2120; b=-0.7570 | k=0.7: w=9.3142; b=0.2532
+itens,equipe_nova,33,monte_carlo,1992,35,2,
+itens,equipe_nova,33,reg_logistica,1992,35,2,{'m__C': 1.0}
+itens,equipe_nova,33,mlp,1992,35,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,33,gradient_boosting,1992,35,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,33,mlp_curva,1992,35,2,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)}"
+itens,equipe_nova,34,burndown_ideal,1972,55,16,
+itens,equipe_nova,34,burndown_calibrado,1972,55,16,k=0.3: w=7.1693; b=-1.7016 | k=0.5: w=8.2634; b=-0.8338 | k=0.7: w=9.5433; b=0.2198
+itens,equipe_nova,34,monte_carlo,1972,55,16,
+itens,equipe_nova,34,reg_logistica,1972,55,16,{'m__C': 1.0}
+itens,equipe_nova,34,mlp,1972,55,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens,equipe_nova,34,gradient_boosting,1972,55,16,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens,equipe_nova,34,mlp_curva,1972,55,16,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,0,burndown_ideal,1152,7,1,
+itens_mesmas,equipe_nova,0,burndown_calibrado,1152,7,1,k=0.3: w=7.4675; b=-1.6526 | k=0.5: w=8.3086; b=-0.7803 | k=0.7: w=8.9783; b=0.2154
+itens_mesmas,equipe_nova,0,monte_carlo,1152,7,1,
+itens_mesmas,equipe_nova,0,reg_logistica,1152,7,1,{'m__C': 1.0}
+itens_mesmas,equipe_nova,0,mlp,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,0,gradient_boosting,1152,7,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,0,mlp_curva,1152,7,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,1,burndown_ideal,1127,32,3,
+itens_mesmas,equipe_nova,1,burndown_calibrado,1127,32,3,k=0.3: w=7.2878; b=-1.6861 | k=0.5: w=8.2187; b=-0.8231 | k=0.7: w=9.0426; b=0.1935
+itens_mesmas,equipe_nova,1,monte_carlo,1127,32,3,
+itens_mesmas,equipe_nova,1,reg_logistica,1127,32,3,{'m__C': 0.1}
+itens_mesmas,equipe_nova,1,mlp,1127,32,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,1,gradient_boosting,1127,32,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,1,mlp_curva,1127,32,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,2,burndown_ideal,1149,10,0,
+itens_mesmas,equipe_nova,2,burndown_calibrado,1149,10,0,k=0.3: w=7.2479; b=-1.6692 | k=0.5: w=8.1776; b=-0.8061 | k=0.7: w=8.8986; b=0.1834
+itens_mesmas,equipe_nova,2,monte_carlo,1149,10,0,
+itens_mesmas,equipe_nova,2,reg_logistica,1149,10,0,{'m__C': 0.1}
+itens_mesmas,equipe_nova,2,mlp,1149,10,0,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,2,gradient_boosting,1149,10,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,2,mlp_curva,1149,10,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,3,burndown_ideal,1142,17,0,
+itens_mesmas,equipe_nova,3,burndown_calibrado,1142,17,0,k=0.3: w=7.2424; b=-1.6654 | k=0.5: w=8.1694; b=-0.8058 | k=0.7: w=8.8947; b=0.1809
+itens_mesmas,equipe_nova,3,monte_carlo,1142,17,0,
+itens_mesmas,equipe_nova,3,reg_logistica,1142,17,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,3,mlp,1142,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,3,gradient_boosting,1142,17,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,3,mlp_curva,1142,17,0,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,4,burndown_ideal,1155,4,1,
+itens_mesmas,equipe_nova,4,burndown_calibrado,1155,4,1,k=0.3: w=7.2196; b=-1.6858 | k=0.5: w=8.2002; b=-0.8205 | k=0.7: w=8.8731; b=0.1659
+itens_mesmas,equipe_nova,4,monte_carlo,1155,4,1,
+itens_mesmas,equipe_nova,4,reg_logistica,1155,4,1,{'m__C': 1.0}
+itens_mesmas,equipe_nova,4,mlp,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,4,gradient_boosting,1155,4,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,4,mlp_curva,1155,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,5,burndown_ideal,1153,6,0,
+itens_mesmas,equipe_nova,5,burndown_calibrado,1153,6,0,k=0.3: w=7.2589; b=-1.6700 | k=0.5: w=8.1921; b=-0.8044 | k=0.7: w=8.9095; b=0.1837
+itens_mesmas,equipe_nova,5,monte_carlo,1153,6,0,
+itens_mesmas,equipe_nova,5,reg_logistica,1153,6,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,5,mlp,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,5,gradient_boosting,1153,6,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,5,mlp_curva,1153,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,6,burndown_ideal,1151,8,0,
+itens_mesmas,equipe_nova,6,burndown_calibrado,1151,8,0,k=0.3: w=7.2515; b=-1.6694 | k=0.5: w=8.1812; b=-0.8065 | k=0.7: w=8.9103; b=0.1824
+itens_mesmas,equipe_nova,6,monte_carlo,1151,8,0,
+itens_mesmas,equipe_nova,6,reg_logistica,1151,8,0,{'m__C': 0.1}
+itens_mesmas,equipe_nova,6,mlp,1151,8,0,"{'m__alpha': 0.001, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,6,gradient_boosting,1151,8,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,6,mlp_curva,1151,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,7,burndown_ideal,1117,42,0,
+itens_mesmas,equipe_nova,7,burndown_calibrado,1117,42,0,k=0.3: w=7.2769; b=-1.6376 | k=0.5: w=8.1740; b=-0.7732 | k=0.7: w=8.9006; b=0.2084
+itens_mesmas,equipe_nova,7,monte_carlo,1117,42,0,
+itens_mesmas,equipe_nova,7,reg_logistica,1117,42,0,{'m__C': 0.1}
+itens_mesmas,equipe_nova,7,mlp,1117,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,7,gradient_boosting,1117,42,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,7,mlp_curva,1117,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,8,burndown_ideal,1152,7,2,
+itens_mesmas,equipe_nova,8,burndown_calibrado,1152,7,2,k=0.3: w=7.2013; b=-1.6924 | k=0.5: w=8.2727; b=-0.7967 | k=0.7: w=9.0139; b=0.2053
+itens_mesmas,equipe_nova,8,monte_carlo,1152,7,2,
+itens_mesmas,equipe_nova,8,reg_logistica,1152,7,2,{'m__C': 0.1}
+itens_mesmas,equipe_nova,8,mlp,1152,7,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,8,gradient_boosting,1152,7,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,8,mlp_curva,1152,7,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,9,burndown_ideal,1151,8,1,
+itens_mesmas,equipe_nova,9,burndown_calibrado,1151,8,1,k=0.3: w=7.3661; b=-1.6735 | k=0.5: w=8.2204; b=-0.8091 | k=0.7: w=8.9190; b=0.1793
+itens_mesmas,equipe_nova,9,monte_carlo,1151,8,1,
+itens_mesmas,equipe_nova,9,reg_logistica,1151,8,1,{'m__C': 1.0}
+itens_mesmas,equipe_nova,9,mlp,1151,8,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,9,gradient_boosting,1151,8,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,9,mlp_curva,1151,8,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,10,burndown_ideal,1158,1,0,
+itens_mesmas,equipe_nova,10,burndown_calibrado,1158,1,0,k=0.3: w=7.2682; b=-1.6729 | k=0.5: w=8.1986; b=-0.8065 | k=0.7: w=8.8744; b=0.1766
+itens_mesmas,equipe_nova,10,monte_carlo,1158,1,0,
+itens_mesmas,equipe_nova,10,reg_logistica,1158,1,0,{'m__C': 0.1}
+itens_mesmas,equipe_nova,10,mlp,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,10,gradient_boosting,1158,1,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,10,mlp_curva,1158,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,11,burndown_ideal,1156,3,1,
+itens_mesmas,equipe_nova,11,burndown_calibrado,1156,3,1,k=0.3: w=7.3142; b=-1.6823 | k=0.5: w=8.2202; b=-0.7986 | k=0.7: w=8.9010; b=0.1827
+itens_mesmas,equipe_nova,11,monte_carlo,1156,3,1,
+itens_mesmas,equipe_nova,11,reg_logistica,1156,3,1,{'m__C': 0.1}
+itens_mesmas,equipe_nova,11,mlp,1156,3,1,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,11,gradient_boosting,1156,3,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,11,mlp_curva,1156,3,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,12,burndown_ideal,922,237,3,
+itens_mesmas,equipe_nova,12,burndown_calibrado,922,237,3,k=0.3: w=6.8826; b=-1.5641 | k=0.5: w=7.8874; b=-0.7674 | k=0.7: w=8.8491; b=0.2084
+itens_mesmas,equipe_nova,12,monte_carlo,922,237,3,
+itens_mesmas,equipe_nova,12,reg_logistica,922,237,3,{'m__C': 1.0}
+itens_mesmas,equipe_nova,12,mlp,922,237,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,12,gradient_boosting,922,237,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,12,mlp_curva,922,237,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,13,burndown_ideal,1154,5,0,
+itens_mesmas,equipe_nova,13,burndown_calibrado,1154,5,0,k=0.3: w=7.2517; b=-1.6742 | k=0.5: w=8.1935; b=-0.8079 | k=0.7: w=8.9218; b=0.1839
+itens_mesmas,equipe_nova,13,monte_carlo,1154,5,0,
+itens_mesmas,equipe_nova,13,reg_logistica,1154,5,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,13,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,13,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,13,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,14,burndown_ideal,1156,3,2,
+itens_mesmas,equipe_nova,14,burndown_calibrado,1156,3,2,k=0.3: w=7.2174; b=-1.6892 | k=0.5: w=8.1557; b=-0.8195 | k=0.7: w=8.8854; b=0.1748
+itens_mesmas,equipe_nova,14,monte_carlo,1156,3,2,
+itens_mesmas,equipe_nova,14,reg_logistica,1156,3,2,{'m__C': 1.0}
+itens_mesmas,equipe_nova,14,mlp,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,14,gradient_boosting,1156,3,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,14,mlp_curva,1156,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,15,burndown_ideal,1128,31,5,
+itens_mesmas,equipe_nova,15,burndown_calibrado,1128,31,5,k=0.3: w=7.5610; b=-1.7091 | k=0.5: w=8.4777; b=-0.8047 | k=0.7: w=9.3681; b=0.2246
+itens_mesmas,equipe_nova,15,monte_carlo,1128,31,5,
+itens_mesmas,equipe_nova,15,reg_logistica,1128,31,5,{'m__C': 0.1}
+itens_mesmas,equipe_nova,15,mlp,1128,31,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,15,gradient_boosting,1128,31,5,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,15,mlp_curva,1128,31,5,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,16,burndown_ideal,1133,26,2,
+itens_mesmas,equipe_nova,16,burndown_calibrado,1133,26,2,k=0.3: w=7.3185; b=-1.6856 | k=0.5: w=8.1534; b=-0.8323 | k=0.7: w=8.9776; b=0.1677
+itens_mesmas,equipe_nova,16,monte_carlo,1133,26,2,
+itens_mesmas,equipe_nova,16,reg_logistica,1133,26,2,{'m__C': 1.0}
+itens_mesmas,equipe_nova,16,mlp,1133,26,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,16,gradient_boosting,1133,26,2,"{'m__learning_rate': 0.1, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,16,mlp_curva,1133,26,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,17,burndown_ideal,1158,1,1,
+itens_mesmas,equipe_nova,17,burndown_calibrado,1158,1,1,k=0.3: w=7.3350; b=-1.6865 | k=0.5: w=8.1822; b=-0.8210 | k=0.7: w=8.8942; b=0.1698
+itens_mesmas,equipe_nova,17,monte_carlo,1158,1,1,
+itens_mesmas,equipe_nova,17,reg_logistica,1158,1,1,{'m__C': 1.0}
+itens_mesmas,equipe_nova,17,mlp,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,17,gradient_boosting,1158,1,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,17,mlp_curva,1158,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,18,burndown_ideal,1154,5,0,
+itens_mesmas,equipe_nova,18,burndown_calibrado,1154,5,0,k=0.3: w=7.2593; b=-1.6720 | k=0.5: w=8.1925; b=-0.8067 | k=0.7: w=8.9136; b=0.1834
+itens_mesmas,equipe_nova,18,monte_carlo,1154,5,0,
+itens_mesmas,equipe_nova,18,reg_logistica,1154,5,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,18,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,18,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,18,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,19,burndown_ideal,1121,38,1,
+itens_mesmas,equipe_nova,19,burndown_calibrado,1121,38,1,k=0.3: w=7.2933; b=-1.6661 | k=0.5: w=8.3293; b=-0.7893 | k=0.7: w=9.0015; b=0.1977
+itens_mesmas,equipe_nova,19,monte_carlo,1121,38,1,
+itens_mesmas,equipe_nova,19,reg_logistica,1121,38,1,{'m__C': 0.1}
+itens_mesmas,equipe_nova,19,mlp,1121,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,19,gradient_boosting,1121,38,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,19,mlp_curva,1121,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,20,burndown_ideal,1154,5,0,
+itens_mesmas,equipe_nova,20,burndown_calibrado,1154,5,0,k=0.3: w=7.2983; b=-1.6644 | k=0.5: w=8.2013; b=-0.7994 | k=0.7: w=8.9785; b=0.2127
+itens_mesmas,equipe_nova,20,monte_carlo,1154,5,0,
+itens_mesmas,equipe_nova,20,reg_logistica,1154,5,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,20,mlp,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,20,gradient_boosting,1154,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,20,mlp_curva,1154,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,21,burndown_ideal,1157,2,0,
+itens_mesmas,equipe_nova,21,burndown_calibrado,1157,2,0,k=0.3: w=7.2578; b=-1.6741 | k=0.5: w=8.1944; b=-0.8063 | k=0.7: w=8.9178; b=0.1851
+itens_mesmas,equipe_nova,21,monte_carlo,1157,2,0,
+itens_mesmas,equipe_nova,21,reg_logistica,1157,2,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,21,mlp,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,21,gradient_boosting,1157,2,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,21,mlp_curva,1157,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,22,burndown_ideal,1119,40,2,
+itens_mesmas,equipe_nova,22,burndown_calibrado,1119,40,2,k=0.3: w=7.1078; b=-1.6698 | k=0.5: w=8.1336; b=-0.8137 | k=0.7: w=8.9245; b=0.1821
+itens_mesmas,equipe_nova,22,monte_carlo,1119,40,2,
+itens_mesmas,equipe_nova,22,reg_logistica,1119,40,2,{'m__C': 1.0}
+itens_mesmas,equipe_nova,22,mlp,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,22,gradient_boosting,1119,40,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,22,mlp_curva,1119,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,23,burndown_ideal,1065,94,3,
+itens_mesmas,equipe_nova,23,burndown_calibrado,1065,94,3,k=0.3: w=7.4542; b=-1.6209 | k=0.5: w=8.2066; b=-0.7717 | k=0.7: w=9.0762; b=0.2385
+itens_mesmas,equipe_nova,23,monte_carlo,1065,94,3,
+itens_mesmas,equipe_nova,23,reg_logistica,1065,94,3,{'m__C': 1.0}
+itens_mesmas,equipe_nova,23,mlp,1065,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,23,gradient_boosting,1065,94,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,23,mlp_curva,1065,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,24,burndown_ideal,1035,124,24,
+itens_mesmas,equipe_nova,24,burndown_calibrado,1035,124,24,k=0.3: w=7.4118; b=-1.8018 | k=0.5: w=8.6759; b=-0.8653 | k=0.7: w=9.0376; b=0.1745
+itens_mesmas,equipe_nova,24,monte_carlo,1035,124,24,
+itens_mesmas,equipe_nova,24,reg_logistica,1035,124,24,{'m__C': 0.1}
+itens_mesmas,equipe_nova,24,mlp,1035,124,24,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,24,gradient_boosting,1035,124,24,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,24,mlp_curva,1035,124,24,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,25,burndown_ideal,1156,3,0,
+itens_mesmas,equipe_nova,25,burndown_calibrado,1156,3,0,k=0.3: w=7.2566; b=-1.6741 | k=0.5: w=8.1953; b=-0.8077 | k=0.7: w=8.9217; b=0.1840
+itens_mesmas,equipe_nova,25,monte_carlo,1156,3,0,
+itens_mesmas,equipe_nova,25,reg_logistica,1156,3,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,25,mlp,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,25,gradient_boosting,1156,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,25,mlp_curva,1156,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,26,burndown_ideal,1122,37,22,
+itens_mesmas,equipe_nova,26,burndown_calibrado,1122,37,22,k=0.3: w=6.8281; b=-1.8152 | k=0.5: w=7.8317; b=-0.9415 | k=0.7: w=8.4388; b=0.0219
+itens_mesmas,equipe_nova,26,monte_carlo,1122,37,22,
+itens_mesmas,equipe_nova,26,reg_logistica,1122,37,22,{'m__C': 10.0}
+itens_mesmas,equipe_nova,26,mlp,1122,37,22,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,26,gradient_boosting,1122,37,22,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,26,mlp_curva,1122,37,22,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,27,burndown_ideal,1140,19,0,
+itens_mesmas,equipe_nova,27,burndown_calibrado,1140,19,0,k=0.3: w=7.2300; b=-1.6573 | k=0.5: w=8.1429; b=-0.7913 | k=0.7: w=8.8912; b=0.2013
+itens_mesmas,equipe_nova,27,monte_carlo,1140,19,0,
+itens_mesmas,equipe_nova,27,reg_logistica,1140,19,0,{'m__C': 1.0}
+itens_mesmas,equipe_nova,27,mlp,1140,19,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,27,gradient_boosting,1140,19,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,27,mlp_curva,1140,19,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,28,burndown_ideal,1110,49,6,
+itens_mesmas,equipe_nova,28,burndown_calibrado,1110,49,6,k=0.3: w=7.3380; b=-1.6958 | k=0.5: w=8.2474; b=-0.8091 | k=0.7: w=9.0652; b=0.2046
+itens_mesmas,equipe_nova,28,monte_carlo,1110,49,6,
+itens_mesmas,equipe_nova,28,reg_logistica,1110,49,6,{'m__C': 1.0}
+itens_mesmas,equipe_nova,28,mlp,1110,49,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,28,gradient_boosting,1110,49,6,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,28,mlp_curva,1110,49,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,29,burndown_ideal,1029,130,4,
+itens_mesmas,equipe_nova,29,burndown_calibrado,1029,130,4,k=0.3: w=7.2385; b=-1.5888 | k=0.5: w=7.9657; b=-0.7490 | k=0.7: w=8.6274; b=0.1817
+itens_mesmas,equipe_nova,29,monte_carlo,1029,130,4,
+itens_mesmas,equipe_nova,29,reg_logistica,1029,130,4,{'m__C': 0.1}
+itens_mesmas,equipe_nova,29,mlp,1029,130,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,29,gradient_boosting,1029,130,4,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,29,mlp_curva,1029,130,4,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,30,burndown_ideal,1061,98,6,
+itens_mesmas,equipe_nova,30,burndown_calibrado,1061,98,6,k=0.3: w=7.0708; b=-1.6038 | k=0.5: w=7.9863; b=-0.7721 | k=0.7: w=8.6335; b=0.1776
+itens_mesmas,equipe_nova,30,monte_carlo,1061,98,6,
+itens_mesmas,equipe_nova,30,reg_logistica,1061,98,6,{'m__C': 0.1}
+itens_mesmas,equipe_nova,30,mlp,1061,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,30,gradient_boosting,1061,98,6,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,30,mlp_curva,1061,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,31,burndown_ideal,1147,12,1,
+itens_mesmas,equipe_nova,31,burndown_calibrado,1147,12,1,k=0.3: w=7.2707; b=-1.6665 | k=0.5: w=8.2040; b=-0.7952 | k=0.7: w=8.8815; b=0.1908
+itens_mesmas,equipe_nova,31,monte_carlo,1147,12,1,
+itens_mesmas,equipe_nova,31,reg_logistica,1147,12,1,{'m__C': 1.0}
+itens_mesmas,equipe_nova,31,mlp,1147,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+itens_mesmas,equipe_nova,31,gradient_boosting,1147,12,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,31,mlp_curva,1147,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+itens_mesmas,equipe_nova,32,burndown_ideal,1104,55,16,
+itens_mesmas,equipe_nova,32,burndown_calibrado,1104,55,16,k=0.3: w=7.2676; b=-1.7894 | k=0.5: w=8.3222; b=-0.8964 | k=0.7: w=9.2037; b=0.1425
+itens_mesmas,equipe_nova,32,monte_carlo,1104,55,16,
+itens_mesmas,equipe_nova,32,reg_logistica,1104,55,16,{'m__C': 1.0}
+itens_mesmas,equipe_nova,32,mlp,1104,55,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+itens_mesmas,equipe_nova,32,gradient_boosting,1104,55,16,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+itens_mesmas,equipe_nova,32,mlp_curva,1104,55,16,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,0,burndown_ideal,915,7,0,
+sem_DM,equipe_nova,0,burndown_calibrado,915,7,0,k=0.3: w=6.2210; b=-1.4491 | k=0.5: w=6.8632; b=-0.6803 | k=0.7: w=8.0097; b=0.2373
+sem_DM,equipe_nova,0,monte_carlo,915,7,0,
+sem_DM,equipe_nova,0,reg_logistica,915,7,0,{'m__C': 0.1}
+sem_DM,equipe_nova,0,mlp,915,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,0,gradient_boosting,915,7,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,0,mlp_curva,915,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,1,burndown_ideal,890,32,2,
+sem_DM,equipe_nova,1,burndown_calibrado,890,32,2,k=0.3: w=6.0541; b=-1.4821 | k=0.5: w=6.6216; b=-0.7390 | k=0.7: w=7.7936; b=0.1605
+sem_DM,equipe_nova,1,monte_carlo,890,32,2,
+sem_DM,equipe_nova,1,reg_logistica,890,32,2,{'m__C': 0.1}
+sem_DM,equipe_nova,1,mlp,890,32,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,1,gradient_boosting,890,32,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,1,mlp_curva,890,32,2,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,2,burndown_ideal,912,10,1,
+sem_DM,equipe_nova,2,burndown_calibrado,912,10,1,k=0.3: w=6.0634; b=-1.4932 | k=0.5: w=6.8248; b=-0.7254 | k=0.7: w=7.8184; b=0.1531
+sem_DM,equipe_nova,2,monte_carlo,912,10,1,
+sem_DM,equipe_nova,2,reg_logistica,912,10,1,{'m__C': 0.1}
+sem_DM,equipe_nova,2,mlp,912,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+sem_DM,equipe_nova,2,gradient_boosting,912,10,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,2,mlp_curva,912,10,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,3,burndown_ideal,905,17,0,
+sem_DM,equipe_nova,3,burndown_calibrado,905,17,0,k=0.3: w=5.9765; b=-1.4759 | k=0.5: w=6.6826; b=-0.7235 | k=0.7: w=7.8375; b=0.1685
+sem_DM,equipe_nova,3,monte_carlo,905,17,0,
+sem_DM,equipe_nova,3,reg_logistica,905,17,0,{'m__C': 0.1}
+sem_DM,equipe_nova,3,mlp,905,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,3,gradient_boosting,905,17,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,3,mlp_curva,905,17,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,4,burndown_ideal,918,4,1,
+sem_DM,equipe_nova,4,burndown_calibrado,918,4,1,k=0.3: w=5.9745; b=-1.5027 | k=0.5: w=6.7360; b=-0.7403 | k=0.7: w=7.8230; b=0.1483
+sem_DM,equipe_nova,4,monte_carlo,918,4,1,
+sem_DM,equipe_nova,4,reg_logistica,918,4,1,{'m__C': 0.1}
+sem_DM,equipe_nova,4,mlp,918,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,4,gradient_boosting,918,4,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,4,mlp_curva,918,4,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,5,burndown_ideal,916,6,0,
+sem_DM,equipe_nova,5,burndown_calibrado,916,6,0,k=0.3: w=5.9873; b=-1.4860 | k=0.5: w=6.7054; b=-0.7270 | k=0.7: w=7.8572; b=0.1712
+sem_DM,equipe_nova,5,monte_carlo,916,6,0,
+sem_DM,equipe_nova,5,reg_logistica,916,6,0,{'m__C': 0.1}
+sem_DM,equipe_nova,5,mlp,916,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+sem_DM,equipe_nova,5,gradient_boosting,916,6,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,5,mlp_curva,916,6,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,6,burndown_ideal,914,8,0,
+sem_DM,equipe_nova,6,burndown_calibrado,914,8,0,k=0.3: w=5.9768; b=-1.4861 | k=0.5: w=6.6991; b=-0.7283 | k=0.7: w=7.8579; b=0.1681
+sem_DM,equipe_nova,6,monte_carlo,914,8,0,
+sem_DM,equipe_nova,6,reg_logistica,914,8,0,{'m__C': 0.1}
+sem_DM,equipe_nova,6,mlp,914,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,6,gradient_boosting,914,8,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,6,mlp_curva,914,8,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,7,burndown_ideal,880,42,0,
+sem_DM,equipe_nova,7,burndown_calibrado,880,42,0,k=0.3: w=6.1026; b=-1.4317 | k=0.5: w=6.7512; b=-0.6780 | k=0.7: w=7.8558; b=0.2081
+sem_DM,equipe_nova,7,monte_carlo,880,42,0,
+sem_DM,equipe_nova,7,reg_logistica,880,42,0,{'m__C': 0.1}
+sem_DM,equipe_nova,7,mlp,880,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,7,gradient_boosting,880,42,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,7,mlp_curva,880,42,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,8,burndown_ideal,915,7,0,
+sem_DM,equipe_nova,8,burndown_calibrado,915,7,0,k=0.3: w=6.0874; b=-1.4674 | k=0.5: w=6.9314; b=-0.6670 | k=0.7: w=8.0353; b=0.2404
+sem_DM,equipe_nova,8,monte_carlo,915,7,0,
+sem_DM,equipe_nova,8,reg_logistica,915,7,0,{'m__C': 0.1}
+sem_DM,equipe_nova,8,mlp,915,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,8,gradient_boosting,915,7,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,8,mlp_curva,915,7,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,9,burndown_ideal,914,8,1,
+sem_DM,equipe_nova,9,burndown_calibrado,914,8,1,k=0.3: w=6.0666; b=-1.4870 | k=0.5: w=6.7277; b=-0.7305 | k=0.7: w=7.8627; b=0.1615
+sem_DM,equipe_nova,9,monte_carlo,914,8,1,
+sem_DM,equipe_nova,9,reg_logistica,914,8,1,{'m__C': 0.1}
+sem_DM,equipe_nova,9,mlp,914,8,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,9,gradient_boosting,914,8,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,9,mlp_curva,914,8,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,10,burndown_ideal,921,1,0,
+sem_DM,equipe_nova,10,burndown_calibrado,921,1,0,k=0.3: w=6.0016; b=-1.4890 | k=0.5: w=6.7191; b=-0.7279 | k=0.7: w=7.8688; b=0.1703
+sem_DM,equipe_nova,10,monte_carlo,921,1,0,
+sem_DM,equipe_nova,10,reg_logistica,921,1,0,{'m__C': 0.1}
+sem_DM,equipe_nova,10,mlp,921,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,10,gradient_boosting,921,1,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,10,mlp_curva,921,1,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,11,burndown_ideal,919,3,0,
+sem_DM,equipe_nova,11,burndown_calibrado,919,3,0,k=0.3: w=6.0350; b=-1.4815 | k=0.5: w=6.8187; b=-0.6981 | k=0.7: w=7.9167; b=0.1948
+sem_DM,equipe_nova,11,monte_carlo,919,3,0,
+sem_DM,equipe_nova,11,reg_logistica,919,3,0,{'m__C': 0.1}
+sem_DM,equipe_nova,11,mlp,919,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,11,gradient_boosting,919,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,11,mlp_curva,919,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,12,burndown_ideal,917,5,0,
+sem_DM,equipe_nova,12,burndown_calibrado,917,5,0,k=0.3: w=5.9854; b=-1.4892 | k=0.5: w=6.7109; b=-0.7289 | k=0.7: w=7.8647; b=0.1702
+sem_DM,equipe_nova,12,monte_carlo,917,5,0,
+sem_DM,equipe_nova,12,reg_logistica,917,5,0,{'m__C': 0.1}
+sem_DM,equipe_nova,12,mlp,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,12,gradient_boosting,917,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,12,mlp_curva,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,13,burndown_ideal,919,3,2,
+sem_DM,equipe_nova,13,burndown_calibrado,919,3,2,k=0.3: w=5.9938; b=-1.5045 | k=0.5: w=6.6797; b=-0.7451 | k=0.7: w=7.7906; b=0.1496
+sem_DM,equipe_nova,13,monte_carlo,919,3,2,
+sem_DM,equipe_nova,13,reg_logistica,919,3,2,{'m__C': 0.1}
+sem_DM,equipe_nova,13,mlp,919,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,13,gradient_boosting,919,3,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,13,mlp_curva,919,3,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,14,burndown_ideal,891,31,2,
+sem_DM,equipe_nova,14,burndown_calibrado,891,31,2,k=0.3: w=6.0894; b=-1.4866 | k=0.5: w=6.7275; b=-0.7227 | k=0.7: w=7.9846; b=0.1837
+sem_DM,equipe_nova,14,monte_carlo,891,31,2,
+sem_DM,equipe_nova,14,reg_logistica,891,31,2,{'m__C': 0.1}
+sem_DM,equipe_nova,14,mlp,891,31,2,"{'m__alpha': 0.01, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,14,gradient_boosting,891,31,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,14,mlp_curva,891,31,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,15,burndown_ideal,896,26,1,
+sem_DM,equipe_nova,15,burndown_calibrado,896,26,1,k=0.3: w=6.0236; b=-1.4829 | k=0.5: w=6.7940; b=-0.7185 | k=0.7: w=7.7843; b=0.1505
+sem_DM,equipe_nova,15,monte_carlo,896,26,1,
+sem_DM,equipe_nova,15,reg_logistica,896,26,1,{'m__C': 0.1}
+sem_DM,equipe_nova,15,mlp,896,26,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,15,gradient_boosting,896,26,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,15,mlp_curva,896,26,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,16,burndown_ideal,921,1,1,
+sem_DM,equipe_nova,16,burndown_calibrado,921,1,1,k=0.3: w=6.0539; b=-1.5013 | k=0.5: w=6.6958; b=-0.7438 | k=0.7: w=7.8185; b=0.1483
+sem_DM,equipe_nova,16,monte_carlo,921,1,1,
+sem_DM,equipe_nova,16,reg_logistica,921,1,1,{'m__C': 0.1}
+sem_DM,equipe_nova,16,mlp,921,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,16,gradient_boosting,921,1,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,16,mlp_curva,921,1,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,17,burndown_ideal,917,5,0,
+sem_DM,equipe_nova,17,burndown_calibrado,917,5,0,k=0.3: w=5.9860; b=-1.4887 | k=0.5: w=6.7099; b=-0.7287 | k=0.7: w=7.8604; b=0.1706
+sem_DM,equipe_nova,17,monte_carlo,917,5,0,
+sem_DM,equipe_nova,17,reg_logistica,917,5,0,{'m__C': 0.1}
+sem_DM,equipe_nova,17,mlp,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,17,gradient_boosting,917,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,17,mlp_curva,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,18,burndown_ideal,884,38,1,
+sem_DM,equipe_nova,18,burndown_calibrado,884,38,1,k=0.3: w=5.9848; b=-1.4745 | k=0.5: w=6.7796; b=-0.7118 | k=0.7: w=7.9390; b=0.1855
+sem_DM,equipe_nova,18,monte_carlo,884,38,1,
+sem_DM,equipe_nova,18,reg_logistica,884,38,1,{'m__C': 0.1}
+sem_DM,equipe_nova,18,mlp,884,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,18,gradient_boosting,884,38,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,18,mlp_curva,884,38,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,19,burndown_ideal,917,5,0,
+sem_DM,equipe_nova,19,burndown_calibrado,917,5,0,k=0.3: w=6.0312; b=-1.4789 | k=0.5: w=6.7255; b=-0.7203 | k=0.7: w=7.9653; b=0.2113
+sem_DM,equipe_nova,19,monte_carlo,917,5,0,
+sem_DM,equipe_nova,19,reg_logistica,917,5,0,{'m__C': 0.1}
+sem_DM,equipe_nova,19,mlp,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,19,gradient_boosting,917,5,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,19,mlp_curva,917,5,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,20,burndown_ideal,920,2,0,
+sem_DM,equipe_nova,20,burndown_calibrado,920,2,0,k=0.3: w=5.9947; b=-1.4897 | k=0.5: w=6.7156; b=-0.7284 | k=0.7: w=7.8658; b=0.1704
+sem_DM,equipe_nova,20,monte_carlo,920,2,0,
+sem_DM,equipe_nova,20,reg_logistica,920,2,0,{'m__C': 0.1}
+sem_DM,equipe_nova,20,mlp,920,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,20,gradient_boosting,920,2,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,20,mlp_curva,920,2,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,21,burndown_ideal,882,40,2,
+sem_DM,equipe_nova,21,burndown_calibrado,882,40,2,k=0.3: w=5.8871; b=-1.4891 | k=0.5: w=6.6695; b=-0.7319 | k=0.7: w=7.9127; b=0.1724
+sem_DM,equipe_nova,21,monte_carlo,882,40,2,
+sem_DM,equipe_nova,21,reg_logistica,882,40,2,{'m__C': 0.1}
+sem_DM,equipe_nova,21,mlp,882,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+sem_DM,equipe_nova,21,gradient_boosting,882,40,2,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,21,mlp_curva,882,40,2,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,22,burndown_ideal,828,94,3,
+sem_DM,equipe_nova,22,burndown_calibrado,828,94,3,k=0.3: w=6.0475; b=-1.4213 | k=0.5: w=6.6987; b=-0.6672 | k=0.7: w=7.8459; b=0.2167
+sem_DM,equipe_nova,22,monte_carlo,828,94,3,
+sem_DM,equipe_nova,22,reg_logistica,828,94,3,{'m__C': 0.1}
+sem_DM,equipe_nova,22,mlp,828,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,22,gradient_boosting,828,94,3,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,22,mlp_curva,828,94,3,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,23,burndown_ideal,798,124,25,
+sem_DM,equipe_nova,23,burndown_calibrado,798,124,25,k=0.3: w=6.1116; b=-1.6744 | k=0.5: w=7.2484; b=-0.8508 | k=0.7: w=7.7924; b=0.0165
+sem_DM,equipe_nova,23,monte_carlo,798,124,25,
+sem_DM,equipe_nova,23,reg_logistica,798,124,25,{'m__C': 10.0}
+sem_DM,equipe_nova,23,mlp,798,124,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,23,gradient_boosting,798,124,25,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,23,mlp_curva,798,124,25,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,24,burndown_ideal,919,3,0,
+sem_DM,equipe_nova,24,burndown_calibrado,919,3,0,k=0.3: w=5.9919; b=-1.4894 | k=0.5: w=6.7146; b=-0.7287 | k=0.7: w=7.8675; b=0.1702
+sem_DM,equipe_nova,24,monte_carlo,919,3,0,
+sem_DM,equipe_nova,24,reg_logistica,919,3,0,{'m__C': 0.1}
+sem_DM,equipe_nova,24,mlp,919,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,24,gradient_boosting,919,3,0,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,24,mlp_curva,919,3,0,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,25,burndown_ideal,885,37,20,
+sem_DM,equipe_nova,25,burndown_calibrado,885,37,20,k=0.3: w=5.4982; b=-1.6504 | k=0.5: w=6.4621; b=-0.8624 | k=0.7: w=7.6199; b=0.0540
+sem_DM,equipe_nova,25,monte_carlo,885,37,20,
+sem_DM,equipe_nova,25,reg_logistica,885,37,20,{'m__C': 0.1}
+sem_DM,equipe_nova,25,mlp,885,37,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,25,gradient_boosting,885,37,20,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,25,mlp_curva,885,37,20,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,26,burndown_ideal,903,19,1,
+sem_DM,equipe_nova,26,burndown_calibrado,903,19,1,k=0.3: w=5.9855; b=-1.4834 | k=0.5: w=6.6954; b=-0.7218 | k=0.7: w=7.7777; b=0.1645
+sem_DM,equipe_nova,26,monte_carlo,903,19,1,
+sem_DM,equipe_nova,26,reg_logistica,903,19,1,{'m__C': 0.1}
+sem_DM,equipe_nova,26,mlp,903,19,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,26,gradient_boosting,903,19,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,26,mlp_curva,903,19,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,27,burndown_ideal,873,49,9,
+sem_DM,equipe_nova,27,burndown_calibrado,873,49,9,k=0.3: w=6.1565; b=-1.5476 | k=0.5: w=6.6650; b=-0.8005 | k=0.7: w=8.3392; b=0.1959
+sem_DM,equipe_nova,27,monte_carlo,873,49,9,
+sem_DM,equipe_nova,27,reg_logistica,873,49,9,{'m__C': 1.0}
+sem_DM,equipe_nova,27,mlp,873,49,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,27,gradient_boosting,873,49,9,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,27,mlp_curva,873,49,9,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,28,burndown_ideal,792,130,8,
+sem_DM,equipe_nova,28,burndown_calibrado,792,130,8,k=0.3: w=6.1158; b=-1.4297 | k=0.5: w=6.6870; b=-0.6900 | k=0.7: w=7.8725; b=0.1673
+sem_DM,equipe_nova,28,monte_carlo,792,130,8,
+sem_DM,equipe_nova,28,reg_logistica,792,130,8,{'m__C': 1.0}
+sem_DM,equipe_nova,28,mlp,792,130,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,28,gradient_boosting,792,130,8,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,28,mlp_curva,792,130,8,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,29,burndown_ideal,824,98,6,
+sem_DM,equipe_nova,29,burndown_calibrado,824,98,6,k=0.3: w=5.7379; b=-1.4103 | k=0.5: w=6.4408; b=-0.6890 | k=0.7: w=7.5110; b=0.1638
+sem_DM,equipe_nova,29,monte_carlo,824,98,6,
+sem_DM,equipe_nova,29,reg_logistica,824,98,6,{'m__C': 0.1}
+sem_DM,equipe_nova,29,mlp,824,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,29,gradient_boosting,824,98,6,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,29,mlp_curva,824,98,6,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,30,burndown_ideal,910,12,1,
+sem_DM,equipe_nova,30,burndown_calibrado,910,12,1,k=0.3: w=5.9698; b=-1.4884 | k=0.5: w=6.6831; b=-0.7220 | k=0.7: w=7.8337; b=0.1744
+sem_DM,equipe_nova,30,monte_carlo,910,12,1,
+sem_DM,equipe_nova,30,reg_logistica,910,12,1,{'m__C': 0.1}
+sem_DM,equipe_nova,30,mlp,910,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (15,)}"
+sem_DM,equipe_nova,30,gradient_boosting,910,12,1,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,30,mlp_curva,910,12,1,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"
+sem_DM,equipe_nova,31,burndown_ideal,867,55,11,
+sem_DM,equipe_nova,31,burndown_calibrado,867,55,11,k=0.3: w=5.7636; b=-1.5555 | k=0.5: w=6.7109; b=-0.7736 | k=0.7: w=8.0912; b=0.1742
+sem_DM,equipe_nova,31,monte_carlo,867,55,11,
+sem_DM,equipe_nova,31,reg_logistica,867,55,11,{'m__C': 0.1}
+sem_DM,equipe_nova,31,mlp,867,55,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (10,)}"
+sem_DM,equipe_nova,31,gradient_boosting,867,55,11,"{'m__learning_rate': 0.05, 'm__max_depth': 2, 'm__max_iter': 100}"
+sem_DM,equipe_nova,31,mlp_curva,867,55,11,"{'m__alpha': 0.1, 'm__hidden_layer_sizes': (5,)}"

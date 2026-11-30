@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from src.data import carregar
-from src.data.reconstrucao import LinhaDoTempo, tabela_pertinencia
+from src.data.reconstrucao import RESOLUCOES_SEM_ENTREGA, LinhaDoTempo, normalizar_status, tabela_pertinencia
 
 # Itens que entram até 1h após Start_Date contam como comprometidos (pico de entradas
 # entre 15 min e 1 h após o início, efeito do ato de iniciar a Sprint no Jira).
@@ -42,6 +42,12 @@ def reconstruir(pert=None, linha=None, sprints=None):
     ref_status = p.inicio.where(p.papel == "comprometido", p.t_in)
     p["concluido_antes_inicio"] = [linha.concluido_em(i, t) for i, t in zip(p.issue_id, ref_status)]
     p["concluido_em"] = [linha.primeira_conclusao_apos(i, t) for i, t in zip(p.issue_id, ref_status)]
+    # entrega = conclusão com resolução de entrega, de item que ainda estava na Sprint ao ser concluído
+    # (itens removidos antes de concluídos e itens fechados como Won't Fix, Duplicate etc. não são entregas)
+    res = carregar.issues().set_index("issue_id").resolution.map(normalizar_status)
+    sem_entrega = p.issue_id.map(res).isin(RESOLUCOES_SEM_ENTREGA)
+    removido_antes = p.removido_em.notna() & (p.removido_em < p.concluido_em)
+    p["entregue_em"] = p.concluido_em.where(~(sem_entrega | removido_antes))
     # story points vigentes no início (comprometidos) ou na entrada (adicionados)
     ref = p.inicio.where(p.papel == "comprometido", p.t_in)
     p["sp"] = [linha.sp_em(i, t) for i, t in zip(p.issue_id, ref)]
@@ -51,7 +57,7 @@ def reconstruir(pert=None, linha=None, sprints=None):
 
 def resumo(itens, s):
     c = itens[(itens.papel == "comprometido") & ~itens.concluido_antes_inicio].copy()
-    c["feito_ate_fim"] = c.concluido_em <= c.fim
+    c["feito_ate_fim"] = c.entregue_em <= c.fim
     c["sp0"] = c.sp.fillna(0)
     g = c.groupby("sprint_id")
     r = pd.DataFrame({

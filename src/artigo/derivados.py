@@ -24,7 +24,7 @@ SEMENTE = 42
 
 def carregar_itens():
     it = pd.read_csv(carregar.INTERIM / "itens_sprint.csv",
-                     parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em"])
+                     parse_dates=["t_in", "t_out", "inicio", "fim", "removido_em", "concluido_em", "entregue_em"])
     c = it[(it.papel == "comprometido") & ~it.concluido_antes_inicio].copy()
     c["peso_sp"] = c.sp.fillna(0)
     c["peso_itens"] = 1.0
@@ -39,8 +39,8 @@ def entregas_diarias(c, resumo):
         n_dias = int(np.ceil(dur.get(sid, np.nan))) if pd.notna(dur.get(sid, np.nan)) else 0
         if n_dias <= 0:
             continue
-        feito = g[g.concluido_em <= g.fim]
-        dia = ((feito.concluido_em - feito.inicio).dt.total_seconds() // 86400).clip(0, n_dias - 1).astype(int)
+        feito = g[g.entregue_em <= g.fim]
+        dia = ((feito.entregue_em - feito.inicio).dt.total_seconds() // 86400).clip(0, n_dias - 1).astype(int)
         for u in ("sp", "itens"):
             out[(sid, u)] = np.bincount(dia, weights=feito[f"peso_{u}"], minlength=n_dias).astype(float)
     return out
@@ -101,7 +101,7 @@ def curvas(base, c):
             continue
         inicio = pd.Timestamp(s.start_date)
         dur = pd.Timedelta(days=s.duracao_dias)
-        conc = g.concluido_em.values
+        conc = g.entregue_em.values
         for u in ("sp", "itens"):
             peso = g[f"peso_{u}"].values
             C = peso.sum()
